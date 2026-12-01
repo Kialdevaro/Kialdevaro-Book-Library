@@ -1,5 +1,5 @@
 {
-  "queryCursor": 18,
+  "queryCursor": 28,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -18,6 +18,9 @@
     "automotive::motorcycle design engineering": 0,
     "automotive::electric vehicles car tuning": 0,
     "rockets-space::rocket propulsion aerospace engineering": 0,
-    "rockets-space::space exploration astronomy astrophysics": 0
+    "rockets-space::space exploration astronomy astrophysics": 0,
+    "rockets-space::satellites spacecraft orbital mechanics": 0,
+    "rockets-space::nasa rockets space mission": 0,
+    "science::earth science climate nature": 0
   }
 }
