@@ -1,5 +1,5 @@
 {
-  "queryCursor": 58,
+  "queryCursor": 74,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -51,6 +51,22 @@
     "pendidikan-pembelajaran::early childhood vocational education": 40,
     "pendidikan-pembelajaran::learning methods evaluation": 40,
     "informasi-dokumentasi::library science archival science": 40,
-    "informasi-dokumentasi::information management metadata": 40
+    "informasi-dokumentasi::information management metadata": 40,
+    "informasi-dokumentasi::bibliography cataloging digital archive": 40,
+    "informasi-dokumentasi::knowledge management publishing": 40,
+    "seni-rupa-desain::painting sculpture graphic design": 40,
+    "seni-rupa-desain::illustration photography architecture": 40,
+    "seni-rupa-desain::animation typography concept art": 40,
+    "seni-rupa-desain::character design visual art": 40,
+    "pertunjukan-media::music composition theater drama": 40,
+    "pertunjukan-media::film cinematography directing": 40,
+    "pertunjukan-media::screenwriting television radio": 40,
+    "pertunjukan-media::sound design 2d 3d animation": 40,
+    "budaya-peradaban::cultural anthropology ethnography": 40,
+    "budaya-peradaban::mythology folklore traditions": 40,
+    "budaya-peradaban::cultural heritage indigenous culture": 40,
+    "budaya-peradaban::popular culture digital culture": 40,
+    "agama-teologi::islamic studies quran tafsir fiqh": 40,
+    "agama-teologi::comparative religion theology": 40
   }
 }
