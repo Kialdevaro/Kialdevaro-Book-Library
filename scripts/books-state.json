@@ -1,5 +1,5 @@
 {
-  "queryCursor": 8,
+  "queryCursor": 18,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -8,6 +8,16 @@
     "science::physics astronomy cosmology": 0,
     "science::biology genetics neuroscience": 0,
     "science::chemistry mathematics science": 0,
-    "science::earth science climate space": 0
+    "science::earth science climate space": 0,
+    "education::education pedagogy teaching learning": 0,
+    "education::study guide curriculum academic": 0,
+    "education::mathematics physics textbook learning": 0,
+    "education::language learning grammar guide": 0,
+    "automotive::automotive engineering car mechanics": 0,
+    "automotive::motorsport racing cars history": 0,
+    "automotive::motorcycle design engineering": 0,
+    "automotive::electric vehicles car tuning": 0,
+    "rockets-space::rocket propulsion aerospace engineering": 0,
+    "rockets-space::space exploration astronomy astrophysics": 0
   }
 }
