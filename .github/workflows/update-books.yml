@@ -1,0 +1,40 @@
+name: Update Book Library
+
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-library:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ambil data buku bertema dari Google Books API
+        env:
+          GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
+        run: node scripts/fetch-books.js
+
+      - name: Commit dan push pembaruan perpustakaan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.json books-*.json scripts/books-state.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto update Book Library archive"
+            git push
+          else
+            echo "Tidak ada perubahan data baru."
+          fi
+          
