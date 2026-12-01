@@ -1,0 +1,13 @@
+{
+  "queryCursor": 8,
+  "offsets": {
+    "technology::programming software engineering": 0,
+    "technology::artificial intelligence machine learning": 0,
+    "technology::web development javascript python": 0,
+    "technology::cybersecurity cloud computing": 0,
+    "science::physics astronomy cosmology": 0,
+    "science::biology genetics neuroscience": 0,
+    "science::chemistry mathematics science": 0,
+    "science::earth science climate space": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "total_books": 0,
+  "shard_size": 1000,
+  "shards": [
+    "books-1.json"
+  ],
+  "themes": {},
+  "updated_at": "2026-12-01T16:25:03.376Z"
+}
