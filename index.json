@@ -1,9 +1,14 @@
 {
-  "total_books": 0,
+  "total_books": 403,
   "shard_size": 1000,
   "shards": [
     "books-1.json"
   ],
-  "themes": {},
-  "updated_at": "2026-12-01T16:33:56.292Z"
+  "themes": {
+    "technology": 115,
+    "science": 114,
+    "gaming": 116,
+    "business": 58
+  },
+  "updated_at": "2026-12-01T16:48:35.422Z"
 }

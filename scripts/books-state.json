@@ -1,5 +1,5 @@
 {
-  "queryCursor": 28,
+  "queryCursor": 42,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -21,6 +21,20 @@
     "rockets-space::space exploration astronomy astrophysics": 0,
     "rockets-space::satellites spacecraft orbital mechanics": 0,
     "rockets-space::nasa rockets space mission": 0,
-    "science::earth science climate nature": 0
+    "science::earth science climate nature": 0,
+    "technology::programming": 40,
+    "technology::artificial intelligence": 40,
+    "technology::python": 40,
+    "technology::javascript": 40,
+    "science::physics": 40,
+    "science::biology": 40,
+    "science::chemistry": 40,
+    "science::science": 40,
+    "gaming::video games": 40,
+    "gaming::gaming": 40,
+    "gaming::game design": 40,
+    "gaming::esports": 40,
+    "business::business": 40,
+    "business::finance": 40
   }
 }
