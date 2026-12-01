@@ -8,171 +8,33 @@ const STATE_PATH = path.join(__dirname, "books-state.json");
 
 const SHARD_SIZE = 1000;
 const MAX_RESULTS_PER_CALL = 40;
-const QUERIES_PER_RUN = 10;
+const QUERIES_PER_RUN = 14;
 
-// Rak tema perpustakaan super lengkap beserta kata kunci pencarian Google Books API
 const LIBRARY_THEMES = [
-  {
-    theme: "anime",
-    label: "Anime",
-    queries: [
-      "anime manga culture history",
-      "japanese animation art guide",
-      "manga illustration character design",
-      "shonen shojo mecha anime"
-    ]
-  },
-  {
-    theme: "comics",
-    label: "Komik",
-    queries: [
-      "comic books graphic novel",
-      "superhero comics illustration",
-      "indie comics sequential art",
-      "manga comic anthology"
-    ]
-  },
-  {
-    theme: "education",
-    label: "Pendidikan",
-    queries: [
-      "education pedagogy teaching learning",
-      "study guide curriculum academic",
-      "mathematics physics textbook learning",
-      "language learning grammar guide"
-    ]
-  },
-  {
-    theme: "automotive",
-    label: "Otomotif",
-    queries: [
-      "automotive engineering car mechanics",
-      "motorsport racing cars history",
-      "motorcycle design engineering",
-      "electric vehicles car tuning"
-    ]
-  },
-  {
-    theme: "rockets-space",
-    label: "Roket & Antariksa",
-    queries: [
-      "rocket propulsion aerospace engineering",
-      "space exploration astronomy astrophysics",
-      "satellites spacecraft orbital mechanics",
-      "nasa rockets space mission"
-    ]
-  },
-  {
-    theme: "technology",
-    label: "Teknologi",
-    queries: [
-      "programming software engineering",
-      "artificial intelligence machine learning",
-      "web development javascript python",
-      "cybersecurity cloud computing"
-    ]
-  },
-  {
-    theme: "science",
-    label: "Sains",
-    queries: [
-      "physics astronomy cosmology",
-      "biology genetics neuroscience",
-      "chemistry mathematics science",
-      "earth science climate nature"
-    ]
-  },
-  {
-    theme: "gaming",
-    label: "Gaming",
-    queries: [
-      "video game design development",
-      "esports gaming history guide",
-      "game engine unity unreal",
-      "retro gaming console lore"
-    ]
-  },
-  {
-    theme: "business",
-    label: "Bisnis",
-    queries: [
-      "business strategy entrepreneurship",
-      "personal finance investing economics",
-      "digital marketing startup management",
-      "leadership productivity finance"
-    ]
-  },
-  {
-    theme: "history",
-    label: "Sejarah",
-    queries: [
-      "world history civilization",
-      "modern history military history",
-      "ancient history archaeology",
-      "asian history biography"
-    ]
-  },
-  {
-    theme: "fiction",
-    label: "Fiksi",
-    queries: [
-      "science fiction fantasy novel",
-      "mystery thriller adventure fiction",
-      "classic literature novel",
-      "literary fiction short stories"
-    ]
-  },
-  {
-    theme: "self-growth",
-    label: "Pengembangan Diri",
-    queries: [
-      "self improvement habits psychology",
-      "cognitive psychology mindset",
-      "communication skills focus",
-      "creative thinking learning"
-    ]
-  },
-  {
-    theme: "health",
-    label: "Kesehatan",
-    queries: [
-      "nutrition health fitness wellness",
-      "human anatomy physiology medicine",
-      "mental health sleep wellbeing",
-      "sports science exercise"
-    ]
-  },
-  {
-    theme: "art-design",
-    label: "Seni & Desain",
-    queries: [
-      "graphic design visual art theory",
-      "digital painting concept art",
-      "architecture industrial design",
-      "photography color composition"
-    ]
-  },
-  {
-    theme: "philosophy",
-    label: "Filsafat",
-    queries: [
-      "philosophy ethics logic metaphysics",
-      "stoicism eastern philosophy",
-      "history of philosophy thinkers",
-      "critical thinking philosophy"
-    ]
-  }
+  { theme: "math", label: "Matematika", queries: ["mathematics", "calculus algebra geometry", "statistics probability", "number theory math"] },
+  { theme: "dictionary-language", label: "Kamus & Bahasa", queries: ["dictionary", "grammar language learning", "english indonesian dictionary", "linguistics vocabulary"] },
+  { theme: "anime", label: "Anime", queries: ["anime", "manga", "japanese animation", "mecha"] },
+  { theme: "comics", label: "Komik", queries: ["comics", "graphic novel", "superhero comics", "comic book"] },
+  { theme: "education", label: "Pendidikan", queries: ["education", "textbook", "study guide", "academic learning"] },
+  { theme: "automotive", label: "Otomotif", queries: ["automotive", "cars", "motorsport", "motorcycle"] },
+  { theme: "rockets-space", label: "Roket & Antariksa", queries: ["rocket", "space", "astronomy", "nasa"] },
+  { theme: "technology", label: "Teknologi", queries: ["programming", "artificial intelligence", "python", "javascript"] },
+  { theme: "science", label: "Sains", queries: ["physics", "biology", "chemistry", "science"] },
+  { theme: "gaming", label: "Gaming", queries: ["video games", "gaming", "game design", "esports"] },
+  { theme: "business", label: "Bisnis", queries: ["business", "finance", "investing", "marketing"] },
+  { theme: "history", label: "Sejarah", queries: ["history", "world history", "ancient history", "biography"] },
+  { theme: "fiction", label: "Fiksi", queries: ["fiction", "fantasy", "science fiction", "novel"] },
+  { theme: "self-growth", label: "Pengembangan Diri", queries: ["psychology", "self improvement", "habits", "mindset"] },
+  { theme: "health", label: "Kesehatan", queries: ["health", "nutrition", "fitness", "medicine"] },
+  { theme: "art-design", label: "Seni & Desain", queries: ["design", "art", "architecture", "illustration"] },
+  { theme: "philosophy", label: "Filsafat", queries: ["philosophy", "ethics", "stoicism", "logic"] }
 ];
 
 function buildQueryQueue() {
   const queue = [];
   for (const group of LIBRARY_THEMES) {
     for (const q of group.queries) {
-      queue.push({
-        theme: group.theme,
-        themeLabel: group.label,
-        query: q
-      });
+      queue.push({ theme: group.theme, themeLabel: group.label, query: q });
     }
   }
   return queue;
@@ -208,7 +70,6 @@ function readJsonSafe(filePath, fallback) {
 
 function loadExistingBooks() {
   const collected = [];
-
   const indexData = readJsonSafe(INDEX_PATH, null);
   if (indexData && Array.isArray(indexData.shards)) {
     for (const shardFile of indexData.shards) {
@@ -216,17 +77,14 @@ function loadExistingBooks() {
       if (Array.isArray(list)) collected.push(...list);
     }
   }
-
   for (const fname of fs.readdirSync(ROOT_DIR)) {
     if (/^books-\d+\.json$/.test(fname)) {
       const list = readJsonSafe(path.join(ROOT_DIR, fname), []);
       if (Array.isArray(list)) collected.push(...list);
     }
   }
-
   const legacyList = readJsonSafe(LEGACY_DATA_PATH, []);
   if (Array.isArray(legacyList)) collected.push(...legacyList);
-
   return collected;
 }
 
@@ -238,11 +96,7 @@ function writeShards(allBooks) {
     const start = i * SHARD_SIZE;
     const chunk = allBooks.slice(start, start + SHARD_SIZE);
     const shardName = `books-${i + 1}.json`;
-    fs.writeFileSync(
-      path.join(ROOT_DIR, shardName),
-      JSON.stringify(chunk, null, 2) + "\n",
-      "utf8"
-    );
+    fs.writeFileSync(path.join(ROOT_DIR, shardName), JSON.stringify(chunk, null, 2) + "\n", "utf8");
     shardNames.push(shardName);
   }
 
@@ -258,19 +112,25 @@ function writeShards(allBooks) {
     themeCounts[t] = (themeCounts[t] || 0) + 1;
   }
 
-  const indexPayload = {
-    total_books: allBooks.length,
-    shard_size: SHARD_SIZE,
-    shards: shardNames,
-    themes: themeCounts,
-    updated_at: new Date().toISOString()
-  };
-
-  fs.writeFileSync(INDEX_PATH, JSON.stringify(indexPayload, null, 2) + "\n", "utf8");
+  fs.writeFileSync(
+    INDEX_PATH,
+    JSON.stringify(
+      {
+        total_books: allBooks.length,
+        shard_size: SHARD_SIZE,
+        shards: shardNames,
+        themes: themeCounts,
+        updated_at: new Date().toISOString()
+      },
+      null,
+      2
+    ) + "\n",
+    "utf8"
+  );
   return shardNames;
 }
 
-function normalizeBookItem(volume, fallbackTheme, fallbackThemeLabel) {
+function normalizeGoogleVolume(volume, fallbackTheme, fallbackThemeLabel) {
   if (!volume || !volume.id || !volume.volumeInfo) return null;
   const info = volume.volumeInfo;
   const title = cleanText(info.title);
@@ -285,17 +145,12 @@ function normalizeBookItem(volume, fallbackTheme, fallbackThemeLabel) {
     : [fallbackThemeLabel];
 
   const imgs = info.imageLinks || {};
-  const thumbnail = toHttpsCover(
-    imgs.thumbnail || imgs.smallThumbnail || imgs.medium || imgs.large || ""
-  );
+  const thumbnail = toHttpsCover(imgs.thumbnail || imgs.smallThumbnail || imgs.medium || imgs.large || "");
 
   const identifiers = Array.isArray(info.industryIdentifiers) ? info.industryIdentifiers : [];
   const isbnObj = identifiers.find((x) => x.type === "ISBN_13") ||
     identifiers.find((x) => x.type === "ISBN_10") ||
     identifiers[0];
-
-  const description = cleanText(info.description || "");
-  const infoUrl = toHttpsCover(info.infoLink || info.canonicalVolumeLink || info.previewLink || "");
 
   return {
     id: `gb_${volume.id}`,
@@ -312,29 +167,62 @@ function normalizeBookItem(volume, fallbackTheme, fallbackThemeLabel) {
     categories,
     isbn: isbnObj ? cleanText(isbnObj.identifier) : "",
     thumbnail,
-    description,
-    info_url: infoUrl,
+    description: cleanText(info.description || ""),
+    info_url: toHttpsCover(info.infoLink || info.canonicalVolumeLink || info.previewLink || ""),
     preview_link: toHttpsCover(info.previewLink || "")
   };
 }
 
-async function fetchBooksBatch(queryItem, startIndex) {
+async function fetchFromGoogleBooks(queryItem, startIndex) {
   const apiKey = process.env.GOOGLE_BOOKS_API_KEY ? `&key=${encodeURIComponent(process.env.GOOGLE_BOOKS_API_KEY)}` : "";
-  const url = `https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(queryItem.query)}&startIndex=${startIndex}&maxResults=${MAX_RESULTS_PER_CALL}&printType=books${apiKey}`;
-
+  const url = `https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(queryItem.query)}&startIndex=${startIndex}&maxResults=${MAX_RESULTS_PER_CALL}${apiKey}`;
   try {
-    const res = await fetch(url, {
-      headers: {
-        "User-Agent": "Mozilla/5.0 (compatible; KialdevaroLibraryBot/1.0)"
-      }
-    });
+    const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; KialdevaroLibraryBot/1.0)" } });
     if (!res.ok) return [];
     const json = await res.json();
     if (!json || !Array.isArray(json.items)) return [];
+    return json.items.map((item) => normalizeGoogleVolume(item, queryItem.theme, queryItem.themeLabel)).filter(Boolean);
+  } catch {
+    return [];
+  }
+}
 
-    return json.items
-      .map((item) => normalizeBookItem(item, queryItem.theme, queryItem.themeLabel))
-      .filter(Boolean);
+async function fetchFromOpenLibraryFallback(queryItem, pageNum) {
+  const url = `https://openlibrary.org/search.json?q=${encodeURIComponent(queryItem.query)}&page=${pageNum}&limit=30`;
+  try {
+    const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; KialdevaroLibraryBot/1.0)" } });
+    if (!res.ok) return [];
+    const json = await res.json();
+    if (!json || !Array.isArray(json.docs)) return [];
+
+    return json.docs
+      .filter((d) => d && d.key && d.title)
+      .map((d) => {
+        const cleanKey = String(d.key).replace(/[^a-zA-Z0-9_-]/g, "_");
+        const coverId = d.cover_i;
+        const isbn = Array.isArray(d.isbn) && d.isbn.length > 0 ? String(d.isbn[0]) : "";
+        return {
+          id: `ol_${cleanKey}`,
+          google_id: "",
+          title: cleanText(d.title),
+          subtitle: cleanText(d.subtitle || ""),
+          authors: Array.isArray(d.author_name) && d.author_name.length > 0
+            ? d.author_name.slice(0, 4).map((a) => cleanText(a))
+            : ["Penulis Tidak Tercatat"],
+          publisher: Array.isArray(d.publisher) && d.publisher.length > 0 ? cleanText(d.publisher[0]) : "Penerbit Resmi",
+          published_date: d.first_publish_year ? String(d.first_publish_year) : "",
+          page_count: Number(d.number_of_pages_median || 0),
+          language: Array.isArray(d.language) && d.language.length > 0 ? cleanText(d.language[0]) : "",
+          theme: queryItem.theme,
+          theme_label: queryItem.themeLabel,
+          categories: [queryItem.themeLabel],
+          isbn,
+          thumbnail: coverId ? `https://covers.openlibrary.org/b/id/${coverId}-M.jpg` : "",
+          description: "",
+          info_url: `https://openlibrary.org${d.key}`,
+          preview_link: `https://openlibrary.org${d.key}`
+        };
+      });
   } catch {
     return [];
   }
@@ -348,9 +236,7 @@ async function run() {
   for (const b of existing) {
     if (!b || !b.id) continue;
     const key = String(b.id);
-    if (!mapById.has(key)) {
-      mapById.set(key, b);
-    }
+    if (!mapById.has(key)) mapById.set(key, b);
   }
 
   const state = readJsonSafe(STATE_PATH, { queryCursor: 0, offsets: {} });
@@ -365,7 +251,11 @@ async function run() {
     const slotKey = `${qItem.theme}::${qItem.query}`;
     const currentOffset = Number(offsets[slotKey] || 0);
 
-    const items = await fetchBooksBatch(qItem, currentOffset);
+    let items = await fetchFromGoogleBooks(qItem, currentOffset);
+    if (items.length === 0) {
+      const pageNum = Math.floor(currentOffset / 30) + 1;
+      items = await fetchFromOpenLibraryFallback(qItem, pageNum);
+    }
 
     if (items.length > 0) {
       for (const book of items) {
@@ -394,17 +284,11 @@ async function run() {
     }
 
     queryCursor = (queryCursor + 1) % queue.length;
-    await new Promise((r) => setTimeout(r, 800));
+    await new Promise((r) => setTimeout(r, 700));
   }
 
   const allBooks = Array.from(mapById.values());
-
-  fs.writeFileSync(
-    STATE_PATH,
-    JSON.stringify({ queryCursor, offsets }, null, 2) + "\n",
-    "utf8"
-  );
-
+  fs.writeFileSync(STATE_PATH, JSON.stringify({ queryCursor, offsets }, null, 2) + "\n", "utf8");
   const shardNames = writeShards(allBooks);
 
   console.log(
