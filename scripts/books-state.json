@@ -1,5 +1,5 @@
 {
-  "queryCursor": 42,
+  "queryCursor": 58,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -35,6 +35,22 @@
     "gaming::game design": 40,
     "gaming::esports": 40,
     "business::business": 40,
-    "business::finance": 40
+    "business::finance": 40,
+    "kedokteran-kesehatan::public health epidemiology nutrition": 40,
+    "kedokteran-kesehatan::psychiatry nursing dentistry": 40,
+    "pertanian-pangan::agronomy horticulture forestry": 40,
+    "pertanian-pangan::animal husbandry aquaculture": 40,
+    "pertanian-pangan::food technology nutrition food security": 40,
+    "pertanian-pangan::organic farming hydroponics": 40,
+    "bahasa-linguistik::linguistics phonetics syntax semantics": 40,
+    "bahasa-linguistik::dictionary grammar translation": 40,
+    "bahasa-linguistik::indonesian language world languages": 40,
+    "bahasa-linguistik::computational linguistics philology": 40,
+    "pendidikan-pembelajaran::pedagogy curriculum teaching": 40,
+    "pendidikan-pembelajaran::educational psychology technology": 40,
+    "pendidikan-pembelajaran::early childhood vocational education": 40,
+    "pendidikan-pembelajaran::learning methods evaluation": 40,
+    "informasi-dokumentasi::library science archival science": 40,
+    "informasi-dokumentasi::information management metadata": 40
   }
 }

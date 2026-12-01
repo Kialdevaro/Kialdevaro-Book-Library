@@ -1,5 +1,6 @@
 {
-  "total_books": 403,
+  "title": "Master Ensiklopedia Pengetahuan Dunia",
+  "total_books": 788,
   "shard_size": 1000,
   "shards": [
     "books-1.json"
@@ -8,7 +9,12 @@
     "technology": 115,
     "science": 114,
     "gaming": 116,
-    "business": 58
+    "business": 58,
+    "kedokteran-kesehatan": 40,
+    "pertanian-pangan": 55,
+    "bahasa-linguistik": 111,
+    "pendidikan-pembelajaran": 119,
+    "informasi-dokumentasi": 60
   },
-  "updated_at": "2026-12-01T16:48:35.422Z"
+  "updated_at": "2026-12-01T16:50:52.872Z"
 }
