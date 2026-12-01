@@ -10,7 +10,6 @@ const SHARD_SIZE = 1000;
 const MAX_RESULTS_PER_CALL = 40;
 const QUERIES_PER_RUN = 16;
 
-// 35 Bidang Utama Master Ensiklopedia Pengetahuan Dunia
 const ENCYCLOPEDIA_SECTORS = [
   { id: "01", slug: "ilmu-formal", label: "01. Ilmu Formal", queries: ["mathematics algebra calculus", "formal logic mathematical logic", "systems theory information theory", "algorithms computation theory"] },
   { id: "02", slug: "ilmu-alam", label: "02. Ilmu Alam", queries: ["physics mechanics quantum", "chemistry organic biochemistry", "biology genetics ecology", "geology astronomy cosmology"] },
@@ -81,6 +80,36 @@ function cleanText(text = "") {
 function toHttpsCover(url = "") {
   if (!url) return "";
   return String(url).replace(/^http:\/\//i, "https://");
+}
+
+function buildRichBookDescription(meta) {
+  const rawDesc = cleanText(meta.description || "");
+  const authorsStr = Array.isArray(meta.authors) && meta.authors.length > 0
+    ? meta.authors.join(", ")
+    : "Penulis Tidak Tercatat";
+  const subtitlePart = meta.subtitle ? ` dengan subjudul "${meta.subtitle}"` : "";
+  const yearPart = meta.published_date ? ` yang diterbitkan pada tahun ${meta.published_date}` : "";
+  const publisherPart = meta.publisher && meta.publisher !== "Penerbit Resmi"
+    ? ` oleh ${meta.publisher}`
+    : "";
+  const pagesPart = Number(meta.page_count) > 0
+    ? ` Buku ini memiliki sekitar ${Number(meta.page_count).toLocaleString("id-ID")} halaman.`
+    : "";
+  const catsPart = Array.isArray(meta.categories) && meta.categories.length > 0
+    ? ` Klasifikasi subjeknya mencakup ${meta.categories.join(", ")}.`
+    : "";
+  const isbnPart = meta.isbn ? ` Nomor identifikasi ISBN tercatat sebagai ${meta.isbn}.` : "";
+
+  const introSentence = `Karya berjudul "${meta.title}"${subtitlePart} disusun oleh ${authorsStr}${publisherPart}${yearPart} dan dikelompokkan ke dalam rak ${meta.theme_label} (topik indeks: ${meta.topic_query}).`;
+  const contextSentence = `Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik ${meta.topic_query} pada bidang ${meta.theme_label}, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya.${pagesPart}${catsPart}${isbnPart}`;
+
+  if (rawDesc.length >= 160) {
+    return `${rawDesc} ${contextSentence}`.trim();
+  }
+  if (rawDesc.length > 0) {
+    return `${introSentence} Ringkasan katalog mencatat: ${rawDesc}. ${contextSentence}`.trim();
+  }
+  return `${introSentence} ${contextSentence}`.trim();
 }
 
 function readJsonSafe(filePath, fallback) {
@@ -177,7 +206,7 @@ function normalizeGoogleVolume(volume, qItem) {
     identifiers.find((x) => x.type === "ISBN_10") ||
     identifiers[0];
 
-  return {
+  const base = {
     id: `gb_${volume.id}`,
     google_id: volume.id,
     title,
@@ -198,6 +227,9 @@ function normalizeGoogleVolume(volume, qItem) {
     info_url: toHttpsCover(info.infoLink || info.canonicalVolumeLink || info.previewLink || ""),
     preview_link: toHttpsCover(info.previewLink || "")
   };
+
+  base.description = buildRichBookDescription(base);
+  return base;
 }
 
 async function fetchFromGoogleBooks(qItem, startIndex) {
@@ -228,7 +260,7 @@ async function fetchFromOpenLibraryFallback(qItem, pageNum) {
         const cleanKey = String(d.key).replace(/[^a-zA-Z0-9_-]/g, "_");
         const coverId = d.cover_i;
         const isbn = Array.isArray(d.isbn) && d.isbn.length > 0 ? String(d.isbn[0]) : "";
-        return {
+        const base = {
           id: `ol_${cleanKey}`,
           google_id: "",
           title: cleanText(d.title),
@@ -251,6 +283,8 @@ async function fetchFromOpenLibraryFallback(qItem, pageNum) {
           info_url: `https://openlibrary.org${d.key}`,
           preview_link: `https://openlibrary.org${d.key}`
         };
+        base.description = buildRichBookDescription(base);
+        return base;
       });
   } catch {
     return [];
@@ -294,14 +328,18 @@ async function run() {
           addedCount++;
         } else {
           const prev = mapById.get(key);
-          mapById.set(key, {
+          const mergedMeta = {
             ...prev,
             thumbnail: book.thumbnail || prev.thumbnail,
-            description: book.description && book.description.length > (prev.description || "").length
-              ? book.description
-              : prev.description,
             info_url: book.info_url || prev.info_url
+          };
+          mergedMeta.description = buildRichBookDescription({
+            ...mergedMeta,
+            description: (book.description && book.description.length > (prev.description || "").length)
+              ? book.description
+              : prev.description
           });
+          mapById.set(key, mergedMeta);
           updatedCount++;
         }
       }
