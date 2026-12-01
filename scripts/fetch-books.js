@@ -8,10 +8,60 @@ const STATE_PATH = path.join(__dirname, "books-state.json");
 
 const SHARD_SIZE = 1000;
 const MAX_RESULTS_PER_CALL = 40;
-const QUERIES_PER_RUN = 8;
+const QUERIES_PER_RUN = 10;
 
-// Rak tema perpustakaan lengkap beserta kata kunci pencarian Google Books API
+// Rak tema perpustakaan super lengkap beserta kata kunci pencarian Google Books API
 const LIBRARY_THEMES = [
+  {
+    theme: "anime",
+    label: "Anime",
+    queries: [
+      "anime manga culture history",
+      "japanese animation art guide",
+      "manga illustration character design",
+      "shonen shojo mecha anime"
+    ]
+  },
+  {
+    theme: "comics",
+    label: "Komik",
+    queries: [
+      "comic books graphic novel",
+      "superhero comics illustration",
+      "indie comics sequential art",
+      "manga comic anthology"
+    ]
+  },
+  {
+    theme: "education",
+    label: "Pendidikan",
+    queries: [
+      "education pedagogy teaching learning",
+      "study guide curriculum academic",
+      "mathematics physics textbook learning",
+      "language learning grammar guide"
+    ]
+  },
+  {
+    theme: "automotive",
+    label: "Otomotif",
+    queries: [
+      "automotive engineering car mechanics",
+      "motorsport racing cars history",
+      "motorcycle design engineering",
+      "electric vehicles car tuning"
+    ]
+  },
+  {
+    theme: "rockets-space",
+    label: "Roket & Antariksa",
+    queries: [
+      "rocket propulsion aerospace engineering",
+      "space exploration astronomy astrophysics",
+      "satellites spacecraft orbital mechanics",
+      "nasa rockets space mission"
+    ]
+  },
   {
     theme: "technology",
     label: "Teknologi",
@@ -29,17 +79,7 @@ const LIBRARY_THEMES = [
       "physics astronomy cosmology",
       "biology genetics neuroscience",
       "chemistry mathematics science",
-      "earth science climate space"
-    ]
-  },
-  {
-    theme: "anime",
-    label: "Anime",
-    queries: [
-      "anime manga culture history",
-      "japanese animation art guide",
-      "manga illustration character design",
-      "shonen shojo mecha anime"
+      "earth science climate nature"
     ]
   },
   {
@@ -90,6 +130,36 @@ const LIBRARY_THEMES = [
       "cognitive psychology mindset",
       "communication skills focus",
       "creative thinking learning"
+    ]
+  },
+  {
+    theme: "health",
+    label: "Kesehatan",
+    queries: [
+      "nutrition health fitness wellness",
+      "human anatomy physiology medicine",
+      "mental health sleep wellbeing",
+      "sports science exercise"
+    ]
+  },
+  {
+    theme: "art-design",
+    label: "Seni & Desain",
+    queries: [
+      "graphic design visual art theory",
+      "digital painting concept art",
+      "architecture industrial design",
+      "photography color composition"
+    ]
+  },
+  {
+    theme: "philosophy",
+    label: "Filsafat",
+    queries: [
+      "philosophy ethics logic metaphysics",
+      "stoicism eastern philosophy",
+      "history of philosophy thinkers",
+      "critical thinking philosophy"
     ]
   }
 ];
@@ -317,7 +387,6 @@ async function run() {
         }
       }
 
-      // Geser startIndex berikutnya; jika sudah mendekati batas paginasi Google Books, reset ke 0
       const nextOffset = currentOffset + MAX_RESULTS_PER_CALL;
       offsets[slotKey] = nextOffset >= 600 ? 0 : nextOffset;
     } else {
