@@ -219,6 +219,8 @@ function normalizeGoogleVolume(volume, qItem) {
   const base = {
     id: `gb_${volume.id}`,
     google_id: volume.id,
+    ia_identifier: "",
+    embed_url: "",
     title,
     subtitle: cleanText(info.subtitle || ""),
     authors,
@@ -259,6 +261,61 @@ async function fetchFromGoogleBooks(qItem, startIndex) {
   }
 }
 
+async function fetchFromInternetArchive(qItem, pageNum) {
+  const q = `(${qItem.query}) AND mediatype:texts`;
+  const url = `https://archive.org/services/search/v1/scrape?q=${encodeURIComponent(q)}&fields=identifier,title,creator,date,language,description,subject&count=25&page=${pageNum}`;
+  try {
+    const res = await fetch(url, {
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; KialdevaroEncyclopediaBot/1.0)" },
+      signal: AbortSignal.timeout(15000)
+    });
+    if (!res.ok) return [];
+    const json = await res.json();
+    const docs = Array.isArray(json && json.items) ? json.items : [];
+
+    return docs
+      .filter((d) => d && d.identifier && d.title)
+      .map((d) => {
+        const identifier = String(d.identifier).trim();
+        const rawCreator = Array.isArray(d.creator) ? d.creator.join(", ") : (d.creator || "");
+        const authors = rawCreator
+          ? String(rawCreator).split(",").map((a) => cleanText(a)).filter(Boolean).slice(0, 4)
+          : ["Penulis Tidak Tercatat"];
+        const subjects = Array.isArray(d.subject)
+          ? d.subject.map((s) => cleanText(s)).filter(Boolean).slice(0, 5)
+          : (d.subject ? [cleanText(String(d.subject))] : [qItem.themeLabel]);
+
+        const base = {
+          id: `ia_${identifier}`,
+          google_id: "",
+          ia_identifier: identifier,
+          embed_url: `https://archive.org/embed/${encodeURIComponent(identifier)}`,
+          title: cleanText(Array.isArray(d.title) ? d.title[0] : d.title),
+          subtitle: "",
+          authors: authors.length > 0 ? authors : ["Penulis Tidak Tercatat"],
+          publisher: "Internet Archive",
+          published_date: d.date ? cleanText(String(d.date)).slice(0, 10) : "",
+          page_count: 0,
+          language: Array.isArray(d.language) ? cleanText(String(d.language[0] || "")) : cleanText(String(d.language || "")),
+          sector_id: qItem.sectorId,
+          theme: qItem.theme,
+          theme_label: qItem.themeLabel,
+          topic_query: qItem.query,
+          categories: subjects.length > 0 ? subjects : [qItem.themeLabel],
+          isbn: "",
+          thumbnail: `https://archive.org/services/img/${encodeURIComponent(identifier)}`,
+          description: cleanText(Array.isArray(d.description) ? d.description.join(" ") : (d.description || "")),
+          info_url: `https://archive.org/details/${encodeURIComponent(identifier)}`,
+          preview_link: `https://archive.org/embed/${encodeURIComponent(identifier)}`
+        };
+        base.description = buildRichBookDescription(base);
+        return base;
+      });
+  } catch {
+    return [];
+  }
+}
+
 async function fetchFromOpenLibraryFallback(qItem, pageNum) {
   const url = `https://openlibrary.org/search.json?q=${encodeURIComponent(qItem.query)}&page=${pageNum}&limit=30`;
   try {
@@ -279,6 +336,8 @@ async function fetchFromOpenLibraryFallback(qItem, pageNum) {
         const base = {
           id: `ol_${cleanKey}`,
           google_id: "",
+          ia_identifier: "",
+          embed_url: "",
           title: cleanText(d.title),
           subtitle: cleanText(d.subtitle || ""),
           authors: Array.isArray(d.author_name) && d.author_name.length > 0
@@ -329,10 +388,13 @@ async function run() {
     const qItem = queue[queryCursor % queue.length];
     const slotKey = `${qItem.theme}::${qItem.query}`;
     const currentOffset = Number(offsets[slotKey] || 0);
+    const pageNum = Math.floor(currentOffset / 30) + 1;
 
-    let items = await fetchFromGoogleBooks(qItem, currentOffset);
+    const gbItems = await fetchFromGoogleBooks(qItem, currentOffset);
+    const iaItems = await fetchFromInternetArchive(qItem, pageNum);
+    let items = [...gbItems, ...iaItems];
+
     if (items.length === 0) {
-      const pageNum = Math.floor(currentOffset / 30) + 1;
       items = await fetchFromOpenLibraryFallback(qItem, pageNum);
     }
 
@@ -346,6 +408,8 @@ async function run() {
           const prev = mapById.get(key);
           const mergedMeta = {
             ...prev,
+            ia_identifier: book.ia_identifier || prev.ia_identifier || "",
+            embed_url: book.embed_url || prev.embed_url || "",
             thumbnail: book.thumbnail || prev.thumbnail,
             info_url: book.info_url || prev.info_url
           };
