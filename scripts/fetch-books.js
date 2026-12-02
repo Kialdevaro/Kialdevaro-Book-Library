@@ -123,19 +123,29 @@ function readJsonSafe(filePath, fallback) {
 
 function loadExistingBooks() {
   const collected = [];
+  const loadedFiles = new Set();
   const indexData = readJsonSafe(INDEX_PATH, null);
+
   if (indexData && Array.isArray(indexData.shards)) {
     for (const shardFile of indexData.shards) {
-      const list = readJsonSafe(path.join(ROOT_DIR, shardFile), []);
+      const fullPath = path.join(ROOT_DIR, shardFile);
+      if (loadedFiles.has(fullPath)) continue;
+      loadedFiles.add(fullPath);
+      const list = readJsonSafe(fullPath, []);
       if (Array.isArray(list)) collected.push(...list);
     }
   }
+
   for (const fname of fs.readdirSync(ROOT_DIR)) {
     if (/^books-\d+\.json$/.test(fname)) {
-      const list = readJsonSafe(path.join(ROOT_DIR, fname), []);
+      const fullPath = path.join(ROOT_DIR, fname);
+      if (loadedFiles.has(fullPath)) continue;
+      loadedFiles.add(fullPath);
+      const list = readJsonSafe(fullPath, []);
       if (Array.isArray(list)) collected.push(...list);
     }
   }
+
   const legacyList = readJsonSafe(LEGACY_DATA_PATH, []);
   if (Array.isArray(legacyList)) collected.push(...legacyList);
   return collected;
@@ -236,7 +246,10 @@ async function fetchFromGoogleBooks(qItem, startIndex) {
   const apiKey = process.env.GOOGLE_BOOKS_API_KEY ? `&key=${encodeURIComponent(process.env.GOOGLE_BOOKS_API_KEY)}` : "";
   const url = `https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(qItem.query)}&startIndex=${startIndex}&maxResults=${MAX_RESULTS_PER_CALL}${apiKey}`;
   try {
-    const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; KialdevaroEncyclopediaBot/1.0)" } });
+    const res = await fetch(url, {
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; KialdevaroEncyclopediaBot/1.0)" },
+      signal: AbortSignal.timeout(15000)
+    });
     if (!res.ok) return [];
     const json = await res.json();
     if (!json || !Array.isArray(json.items)) return [];
@@ -249,7 +262,10 @@ async function fetchFromGoogleBooks(qItem, startIndex) {
 async function fetchFromOpenLibraryFallback(qItem, pageNum) {
   const url = `https://openlibrary.org/search.json?q=${encodeURIComponent(qItem.query)}&page=${pageNum}&limit=30`;
   try {
-    const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; KialdevaroEncyclopediaBot/1.0)" } });
+    const res = await fetch(url, {
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; KialdevaroEncyclopediaBot/1.0)" },
+      signal: AbortSignal.timeout(15000)
+    });
     if (!res.ok) return [];
     const json = await res.json();
     if (!json || !Array.isArray(json.docs)) return [];
