@@ -1,5 +1,5 @@
 {
-  "queryCursor": 138,
+  "queryCursor": 14,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -131,6 +131,22 @@
     "profesi-keterampilan::technical skills trades craft": 40,
     "profesi-keterampilan::workplace skills management": 0,
     "arsip-objek-sumber-daya::animals plants fungi microorganisms": 40,
-    "arsip-objek-sumber-daya::minerals rocks chemical elements": 40
+    "arsip-objek-sumber-daya::minerals rocks chemical elements": 40,
+    "arsip-objek-sumber-daya::planets stars galaxies solar system": 40,
+    "arsip-objek-sumber-daya::countries geography natural resources": 40,
+    "ilmu-formal::mathematics algebra calculus": 40,
+    "ilmu-formal::formal logic mathematical logic": 40,
+    "ilmu-formal::systems theory information theory": 40,
+    "ilmu-formal::algorithms computation theory": 40,
+    "ilmu-alam::physics mechanics quantum": 40,
+    "ilmu-alam::chemistry organic biochemistry": 40,
+    "ilmu-alam::biology genetics ecology": 40,
+    "ilmu-alam::geology astronomy cosmology": 40,
+    "ilmu-sosial::sociology cultural anthropology": 40,
+    "ilmu-sosial::cognitive psychology social psychology": 40,
+    "ilmu-sosial::demography criminology": 40,
+    "ilmu-sosial::mass communication journalism": 40,
+    "politik-pemerintahan::political science geopolitics": 40,
+    "politik-pemerintahan::international relations diplomacy": 40
   }
 }

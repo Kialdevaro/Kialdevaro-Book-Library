@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 2364,
+  "total_books": 2780,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -36,7 +36,11 @@
     "media-digital-audiovisual": 32,
     "game-hiburan-interaktif": 34,
     "profesi-keterampilan": 62,
-    "arsip-objek-sumber-daya": 23
+    "arsip-objek-sumber-daya": 79,
+    "ilmu-formal": 114,
+    "ilmu-alam": 96,
+    "ilmu-sosial": 91,
+    "politik-pemerintahan": 59
   },
-  "updated_at": "2026-12-02T15:38:18.031Z"
+  "updated_at": "2026-12-02T15:45:06.278Z"
 }
