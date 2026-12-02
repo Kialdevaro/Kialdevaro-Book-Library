@@ -1,5 +1,5 @@
 {
-  "queryCursor": 90,
+  "queryCursor": 106,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -83,6 +83,22 @@
     "olahraga-ilmu-gerak::football basketball badminton athletics": 40,
     "olahraga-ilmu-gerak::martial arts swimming sports": 40,
     "transportasi-pariwisata::transportation aviation maritime rail": 40,
-    "transportasi-pariwisata::tourism hospitality destination management": 40
+    "transportasi-pariwisata::tourism hospitality destination management": 40,
+    "transportasi-pariwisata::ecotourism tourism economics": 40,
+    "transportasi-pariwisata::transport logistics safety": 40,
+    "arsitektur-pembangunan::urban planning regional planning": 40,
+    "arsitektur-pembangunan::landscape architecture construction": 40,
+    "arsitektur-pembangunan::infrastructure spatial planning": 40,
+    "arsitektur-pembangunan::sustainable building conservation": 40,
+    "ilmu-interdisipliner::neuroscience bioinformatics nanotechnology": 0,
+    "ilmu-interdisipliner::cognitive science complex systems": 40,
+    "ilmu-interdisipliner::forensic science data science": 40,
+    "ilmu-interdisipliner::sustainability disaster science": 40,
+    "jenis-buku-karya::encyclopedia dictionary atlas almanac": 40,
+    "jenis-buku-karya::biography autobiography memoir": 40,
+    "jenis-buku-karya::reference book textbook guide": 40,
+    "jenis-buku-karya::self help finance cooking book": 40,
+    "sastra-fiksi::novel poetry drama literature": 40,
+    "sastra-fiksi::science fiction fantasy thriller": 40
   }
 }

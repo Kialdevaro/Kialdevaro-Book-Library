@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 1464,
+  "total_books": 1862,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -23,7 +23,11 @@
     "bisnis-manajemen": 92,
     "militer-pertahanan": 101,
     "olahraga-ilmu-gerak": 52,
-    "transportasi-pariwisata": 25
+    "transportasi-pariwisata": 84,
+    "arsitektur-pembangunan": 120,
+    "ilmu-interdisipliner": 90,
+    "jenis-buku-karya": 70,
+    "sastra-fiksi": 59
   },
-  "updated_at": "2026-12-02T14:54:16.045Z"
+  "updated_at": "2026-12-02T15:17:14.985Z"
 }
