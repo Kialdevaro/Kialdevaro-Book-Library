@@ -1,5 +1,5 @@
 {
-  "queryCursor": 122,
+  "queryCursor": 138,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -115,6 +115,22 @@
     "dokumen-arsip-resmi::financial report corporate governance": 40,
     "dokumen-arsip-resmi::public policy legal documents": 40,
     "penelitian-publikasi::scientific journal research methodology": 40,
-    "penelitian-publikasi::thesis dissertation conference proceedings": 0
+    "penelitian-publikasi::thesis dissertation conference proceedings": 0,
+    "penelitian-publikasi::literature review meta analysis": 40,
+    "penelitian-publikasi::research dataset academic": 40,
+    "media-digital-audiovisual::documentary film podcast audiobook": 0,
+    "media-digital-audiovisual::virtual reality augmented reality": 40,
+    "media-digital-audiovisual::educational video tutorial webinar": 0,
+    "media-digital-audiovisual::interactive simulation digital museum": 40,
+    "game-hiburan-interaktif::video game history game design": 40,
+    "game-hiburan-interaktif::game engine developer studio": 40,
+    "game-hiburan-interaktif::esports gaming culture lore": 0,
+    "game-hiburan-interaktif::game soundtrack art interactive": 40,
+    "profesi-keterampilan::career skills vocational training": 40,
+    "profesi-keterampilan::professional ethics leadership": 40,
+    "profesi-keterampilan::technical skills trades craft": 40,
+    "profesi-keterampilan::workplace skills management": 0,
+    "arsip-objek-sumber-daya::animals plants fungi microorganisms": 40,
+    "arsip-objek-sumber-daya::minerals rocks chemical elements": 40
   }
 }
