@@ -1,10 +1,11 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 1862,
+  "total_books": 2175,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
-    "books-2.json"
+    "books-2.json",
+    "books-3.json"
   ],
   "themes": {
     "technology": 115,
@@ -27,7 +28,11 @@
     "arsitektur-pembangunan": 120,
     "ilmu-interdisipliner": 90,
     "jenis-buku-karya": 70,
-    "sastra-fiksi": 59
+    "sastra-fiksi": 118,
+    "komik-bergambar": 25,
+    "media-berita-jurnalistik": 118,
+    "dokumen-arsip-resmi": 91,
+    "penelitian-publikasi": 20
   },
-  "updated_at": "2026-12-02T15:17:14.985Z"
+  "updated_at": "2026-12-02T15:25:15.628Z"
 }

@@ -1,5 +1,5 @@
 {
-  "queryCursor": 106,
+  "queryCursor": 122,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -99,6 +99,22 @@
     "jenis-buku-karya::reference book textbook guide": 40,
     "jenis-buku-karya::self help finance cooking book": 40,
     "sastra-fiksi::novel poetry drama literature": 40,
-    "sastra-fiksi::science fiction fantasy thriller": 40
+    "sastra-fiksi::science fiction fantasy thriller": 40,
+    "sastra-fiksi::mystery detective romance adventure": 40,
+    "sastra-fiksi::mythology folklore fairy tale": 40,
+    "komik-bergambar::manga manhwa manhua comics": 40,
+    "komik-bergambar::graphic novel webtoon comic strip": 0,
+    "komik-bergambar::superhero comic educational comic": 40,
+    "komik-bergambar::illustrated book sequential art": 40,
+    "media-berita-jurnalistik::journalism investigative reporting": 40,
+    "media-berita-jurnalistik::newspaper magazine editorial": 40,
+    "media-berita-jurnalistik::data journalism media news": 40,
+    "media-berita-jurnalistik::press reporting opinion": 40,
+    "dokumen-arsip-resmi::constitution treaties international law": 40,
+    "dokumen-arsip-resmi::patents technical manual standards": 40,
+    "dokumen-arsip-resmi::financial report corporate governance": 40,
+    "dokumen-arsip-resmi::public policy legal documents": 40,
+    "penelitian-publikasi::scientific journal research methodology": 40,
+    "penelitian-publikasi::thesis dissertation conference proceedings": 0
   }
 }
