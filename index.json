@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 1137,
+  "total_books": 1464,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -19,7 +19,11 @@
     "seni-rupa-desain": 90,
     "pertunjukan-media": 66,
     "budaya-peradaban": 120,
-    "agama-teologi": 31
+    "agama-teologi": 88,
+    "bisnis-manajemen": 92,
+    "militer-pertahanan": 101,
+    "olahraga-ilmu-gerak": 52,
+    "transportasi-pariwisata": 25
   },
-  "updated_at": "2026-12-01T16:57:23.263Z"
+  "updated_at": "2026-12-02T14:54:16.045Z"
 }

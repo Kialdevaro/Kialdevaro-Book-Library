@@ -1,5 +1,5 @@
 {
-  "queryCursor": 74,
+  "queryCursor": 90,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -67,6 +67,22 @@
     "budaya-peradaban::cultural heritage indigenous culture": 40,
     "budaya-peradaban::popular culture digital culture": 40,
     "agama-teologi::islamic studies quran tafsir fiqh": 40,
-    "agama-teologi::comparative religion theology": 40
+    "agama-teologi::comparative religion theology": 40,
+    "agama-teologi::history of religions philosophy of religion": 40,
+    "agama-teologi::religious studies scripture": 40,
+    "bisnis-manajemen::strategic management operations": 40,
+    "bisnis-manajemen::entrepreneurship marketing branding": 40,
+    "bisnis-manajemen::supply chain logistics project management": 40,
+    "bisnis-manajemen::human resources ecommerce corporate": 40,
+    "militer-pertahanan::military strategy tactics warfare": 40,
+    "militer-pertahanan::defense technology national security": 40,
+    "militer-pertahanan::intelligence studies conflict peace": 40,
+    "militer-pertahanan::military history humanitarian law": 40,
+    "olahraga-ilmu-gerak::sports science biomechanics physiology": 40,
+    "olahraga-ilmu-gerak::coaching sports psychology nutrition": 40,
+    "olahraga-ilmu-gerak::football basketball badminton athletics": 40,
+    "olahraga-ilmu-gerak::martial arts swimming sports": 40,
+    "transportasi-pariwisata::transportation aviation maritime rail": 40,
+    "transportasi-pariwisata::tourism hospitality destination management": 40
   }
 }
