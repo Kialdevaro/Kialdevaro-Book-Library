@@ -1,5 +1,5 @@
 {
-  "queryCursor": 14,
+  "queryCursor": 30,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -147,6 +147,22 @@
     "ilmu-sosial::demography criminology": 40,
     "ilmu-sosial::mass communication journalism": 40,
     "politik-pemerintahan::political science geopolitics": 40,
-    "politik-pemerintahan::international relations diplomacy": 40
+    "politik-pemerintahan::international relations diplomacy": 40,
+    "politik-pemerintahan::public administration policy": 40,
+    "politik-pemerintahan::democracy governance elections": 40,
+    "ekonomi-keuangan::microeconomics macroeconomics": 40,
+    "ekonomi-keuangan::banking investment stock market": 40,
+    "ekonomi-keuangan::accounting taxation finance": 40,
+    "ekonomi-keuangan::islamic economics digital economy": 40,
+    "hukum-keadilan::criminal law civil law": 40,
+    "hukum-keadilan::constitutional international law": 40,
+    "hukum-keadilan::business law intellectual property": 40,
+    "hukum-keadilan::human rights cyber law": 40,
+    "sejarah-peradaban::world history indonesian history": 40,
+    "sejarah-peradaban::ancient history archaeology": 40,
+    "sejarah-peradaban::military history economic history": 40,
+    "sejarah-peradaban::history of civilization": 40,
+    "filsafat-pemikiran::philosophy metaphysics epistemology": 40,
+    "filsafat-pemikiran::ethics logic aesthetics": 40
   }
 }

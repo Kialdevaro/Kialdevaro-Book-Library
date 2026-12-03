@@ -1,11 +1,12 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 2780,
+  "total_books": 3202,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
     "books-2.json",
-    "books-3.json"
+    "books-3.json",
+    "books-4.json"
   ],
   "themes": {
     "technology": 115,
@@ -40,7 +41,11 @@
     "ilmu-formal": 114,
     "ilmu-alam": 96,
     "ilmu-sosial": 91,
-    "politik-pemerintahan": 59
+    "politik-pemerintahan": 119,
+    "ekonomi-keuangan": 92,
+    "hukum-keadilan": 100,
+    "sejarah-peradaban": 111,
+    "filsafat-pemikiran": 59
   },
-  "updated_at": "2026-12-02T15:45:06.278Z"
+  "updated_at": "2026-12-03T17:00:59.693Z"
 }
