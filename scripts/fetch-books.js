@@ -151,6 +151,14 @@ function loadExistingBooks() {
   return collected;
 }
 
+function sortBooksNewestFirst(books) {
+  return [...books].sort((a, b) => {
+    const timeA = Date.parse((a && (a.updated_at || a.added_at)) || 0) || 0;
+    const timeB = Date.parse((b && (b.updated_at || b.added_at)) || 0) || 0;
+    return timeB - timeA;
+  });
+}
+
 function writeShards(allBooks) {
   const shardNames = [];
   const totalShards = Math.max(1, Math.ceil(allBooks.length / SHARD_SIZE));
@@ -370,12 +378,21 @@ async function run() {
   const queue = buildQueryQueue();
   const existing = loadExistingBooks();
   const mapById = new Map();
+  const runTimestamp = new Date().toISOString();
 
-  for (const b of existing) {
-    if (!b || !b.id) continue;
+  existing.forEach((b, idx) => {
+    if (!b || !b.id) return;
     const key = String(b.id);
-    if (!mapById.has(key)) mapById.set(key, b);
-  }
+    if (!mapById.has(key)) {
+      const fallbackMs = Date.now() - ((existing.length - idx) * 1000);
+      const fallbackIso = new Date(fallbackMs).toISOString();
+      mapById.set(key, {
+        ...b,
+        added_at: b.added_at || fallbackIso,
+        updated_at: b.updated_at || b.added_at || fallbackIso
+      });
+    }
+  });
 
   const state = readJsonSafe(STATE_PATH, { queryCursor: 0, offsets: {} });
   let queryCursor = typeof state.queryCursor === "number" ? state.queryCursor : 0;
@@ -401,8 +418,13 @@ async function run() {
     if (items.length > 0) {
       for (const book of items) {
         const key = String(book.id);
+        const itemStamp = new Date().toISOString();
         if (!mapById.has(key)) {
-          mapById.set(key, book);
+          mapById.set(key, {
+            ...book,
+            added_at: itemStamp,
+            updated_at: itemStamp
+          });
           addedCount++;
         } else {
           const prev = mapById.get(key);
@@ -411,7 +433,9 @@ async function run() {
             ia_identifier: book.ia_identifier || prev.ia_identifier || "",
             embed_url: book.embed_url || prev.embed_url || "",
             thumbnail: book.thumbnail || prev.thumbnail,
-            info_url: book.info_url || prev.info_url
+            info_url: book.info_url || prev.info_url,
+            added_at: prev.added_at || itemStamp,
+            updated_at: itemStamp
           };
           mergedMeta.description = buildRichBookDescription({
             ...mergedMeta,
@@ -434,8 +458,8 @@ async function run() {
     await new Promise((r) => setTimeout(r, 700));
   }
 
-  const allBooks = Array.from(mapById.values());
-  fs.writeFileSync(STATE_PATH, JSON.stringify({ queryCursor, offsets }, null, 2) + "\n", "utf8");
+  const allBooks = sortBooksNewestFirst(Array.from(mapById.values()));
+  fs.writeFileSync(STATE_PATH, JSON.stringify({ queryCursor, offsets, last_run: runTimestamp }, null, 2) + "\n", "utf8");
   const shardNames = writeShards(allBooks);
 
   console.log(
