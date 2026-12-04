@@ -1,22 +1,28 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 3782,
+  "total_books": 4079,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
     "books-2.json",
     "books-3.json",
-    "books-4.json"
+    "books-4.json",
+    "books-5.json"
   ],
   "themes": {
-    "seni-rupa-desain": 134,
-    "pertunjukan-media": 66,
+    "bisnis-manajemen": 151,
+    "agama-teologi": 178,
+    "game-hiburan-interaktif": 34,
+    "budaya-peradaban": 238,
+    "pertunjukan-media": 95,
+    "seni-rupa-desain": 135,
+    "militer-pertahanan": 101,
+    "penelitian-publikasi": 58,
+    "komik-bergambar": 25,
     "informasi-dokumentasi": 191,
     "pendidikan-pembelajaran": 238,
     "pertanian-pangan": 67,
     "bahasa-linguistik": 163,
-    "penelitian-publikasi": 58,
-    "militer-pertahanan": 101,
     "kedokteran-kesehatan": 130,
     "teknik-rekayasa": 92,
     "science": 114,
@@ -32,22 +38,17 @@
     "ilmu-alam": 96,
     "arsip-objek-sumber-daya": 79,
     "profesi-keterampilan": 62,
-    "game-hiburan-interaktif": 34,
     "media-digital-audiovisual": 32,
     "dokumen-arsip-resmi": 91,
     "media-berita-jurnalistik": 118,
-    "komik-bergambar": 25,
     "sastra-fiksi": 118,
     "jenis-buku-karya": 70,
     "ilmu-interdisipliner": 90,
     "arsitektur-pembangunan": 120,
     "transportasi-pariwisata": 84,
     "olahraga-ilmu-gerak": 52,
-    "bisnis-manajemen": 92,
-    "agama-teologi": 88,
-    "budaya-peradaban": 120,
     "business": 58,
     "gaming": 116
   },
-  "updated_at": "2026-12-04T09:28:49.097Z"
+  "updated_at": "2026-12-04T20:17:56.905Z"
 }
