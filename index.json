@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 4637,
+  "total_books": 4827,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -10,28 +10,30 @@
     "books-5.json"
   ],
   "themes": {
+    "media-digital-audiovisual": 62,
+    "informasi-dokumentasi": 191,
+    "media-berita-jurnalistik": 192,
+    "penelitian-publikasi": 74,
+    "jenis-buku-karya": 126,
+    "bahasa-linguistik": 163,
+    "militer-pertahanan": 185,
+    "seni-rupa-desain": 135,
+    "dokumen-arsip-resmi": 161,
+    "pertunjukan-media": 95,
     "sastra-fiksi": 234,
     "gaming": 116,
-    "jenis-buku-karya": 126,
     "hukum-keadilan": 100,
-    "media-berita-jurnalistik": 118,
     "ilmu-interdisipliner": 179,
     "ilmu-sosial": 91,
     "arsitektur-pembangunan": 234,
-    "informasi-dokumentasi": 191,
-    "penelitian-publikasi": 58,
     "transportasi-pariwisata": 125,
-    "pertunjukan-media": 95,
-    "bahasa-linguistik": 163,
     "bisnis-manajemen": 180,
     "olahraga-ilmu-gerak": 81,
-    "militer-pertahanan": 185,
     "sejarah-peradaban": 111,
     "kedokteran-kesehatan": 130,
     "agama-teologi": 178,
     "game-hiburan-interaktif": 34,
     "budaya-peradaban": 238,
-    "seni-rupa-desain": 135,
     "komik-bergambar": 25,
     "pendidikan-pembelajaran": 238,
     "pertanian-pangan": 67,
@@ -46,9 +48,7 @@
     "ilmu-alam": 96,
     "arsip-objek-sumber-daya": 79,
     "profesi-keterampilan": 62,
-    "media-digital-audiovisual": 32,
-    "dokumen-arsip-resmi": 91,
     "business": 58
   },
-  "updated_at": "2026-12-05T11:29:31.534Z"
+  "updated_at": "2026-12-05T19:52:03.013Z"
 }
