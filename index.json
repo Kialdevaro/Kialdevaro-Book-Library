@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 4079,
+  "total_books": 4322,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -10,27 +10,30 @@
     "books-5.json"
   ],
   "themes": {
-    "bisnis-manajemen": 151,
+    "arsitektur-pembangunan": 180,
+    "bahasa-linguistik": 163,
+    "bisnis-manajemen": 180,
+    "transportasi-pariwisata": 125,
+    "olahraga-ilmu-gerak": 81,
+    "militer-pertahanan": 185,
+    "sejarah-peradaban": 111,
+    "kedokteran-kesehatan": 130,
     "agama-teologi": 178,
     "game-hiburan-interaktif": 34,
     "budaya-peradaban": 238,
     "pertunjukan-media": 95,
     "seni-rupa-desain": 135,
-    "militer-pertahanan": 101,
     "penelitian-publikasi": 58,
     "komik-bergambar": 25,
     "informasi-dokumentasi": 191,
     "pendidikan-pembelajaran": 238,
     "pertanian-pangan": 67,
-    "bahasa-linguistik": 163,
-    "kedokteran-kesehatan": 130,
     "teknik-rekayasa": 92,
     "science": 114,
     "komputer-teknologi": 50,
     "technology": 115,
     "ilmu-formal": 114,
     "filsafat-pemikiran": 91,
-    "sejarah-peradaban": 111,
     "hukum-keadilan": 100,
     "ekonomi-keuangan": 92,
     "politik-pemerintahan": 119,
@@ -44,11 +47,8 @@
     "sastra-fiksi": 118,
     "jenis-buku-karya": 70,
     "ilmu-interdisipliner": 90,
-    "arsitektur-pembangunan": 120,
-    "transportasi-pariwisata": 84,
-    "olahraga-ilmu-gerak": 52,
     "business": 58,
     "gaming": 116
   },
-  "updated_at": "2026-12-04T20:17:56.905Z"
+  "updated_at": "2026-12-05T02:46:22.534Z"
 }
