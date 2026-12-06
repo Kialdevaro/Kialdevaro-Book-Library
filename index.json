@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 5054,
+  "total_books": 5463,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -11,10 +11,19 @@
     "books-6.json"
   ],
   "themes": {
-    "ilmu-formal": 173,
-    "komputer-teknologi": 50,
+    "ekonomi-keuangan": 152,
+    "politik-pemerintahan": 236,
+    "business": 58,
     "militer-pertahanan": 185,
+    "media-berita-jurnalistik": 192,
+    "ilmu-sosial": 178,
+    "pendidikan-pembelajaran": 238,
+    "budaya-peradaban": 238,
     "arsip-objek-sumber-daya": 130,
+    "ilmu-alam": 185,
+    "komputer-teknologi": 50,
+    "ilmu-formal": 229,
+    "filsafat-pemikiran": 91,
     "bisnis-manajemen": 180,
     "profesi-keterampilan": 151,
     "bahasa-linguistik": 163,
@@ -22,7 +31,6 @@
     "game-hiburan-interaktif": 62,
     "media-digital-audiovisual": 62,
     "informasi-dokumentasi": 191,
-    "media-berita-jurnalistik": 192,
     "penelitian-publikasi": 74,
     "jenis-buku-karya": 126,
     "dokumen-arsip-resmi": 161,
@@ -31,25 +39,17 @@
     "gaming": 116,
     "hukum-keadilan": 100,
     "ilmu-interdisipliner": 179,
-    "ilmu-sosial": 91,
     "arsitektur-pembangunan": 234,
     "transportasi-pariwisata": 125,
     "olahraga-ilmu-gerak": 81,
     "sejarah-peradaban": 111,
     "kedokteran-kesehatan": 130,
     "agama-teologi": 178,
-    "budaya-peradaban": 238,
     "komik-bergambar": 25,
-    "pendidikan-pembelajaran": 238,
     "pertanian-pangan": 67,
     "teknik-rekayasa": 92,
     "science": 114,
-    "technology": 115,
-    "filsafat-pemikiran": 91,
-    "ekonomi-keuangan": 92,
-    "politik-pemerintahan": 119,
-    "ilmu-alam": 96,
-    "business": 58
+    "technology": 115
   },
-  "updated_at": "2026-12-06T02:03:10.262Z"
+  "updated_at": "2026-12-06T11:22:57.608Z"
 }
