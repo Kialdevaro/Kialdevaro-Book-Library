@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 5839,
+  "total_books": 6024,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -8,23 +8,28 @@
     "books-3.json",
     "books-4.json",
     "books-5.json",
-    "books-6.json"
+    "books-6.json",
+    "books-7.json"
   ],
   "themes": {
+    "ilmu-formal": 229,
+    "bahasa-linguistik": 192,
+    "pertanian-pangan": 67,
+    "kedokteran-kesehatan": 208,
+    "penelitian-publikasi": 74,
+    "militer-pertahanan": 185,
+    "pertunjukan-media": 95,
+    "teknik-rekayasa": 170,
     "technology": 115,
     "komputer-teknologi": 105,
-    "ilmu-formal": 229,
     "agama-teologi": 178,
     "filsafat-pemikiran": 179,
     "sejarah-peradaban": 227,
-    "bahasa-linguistik": 163,
     "hukum-keadilan": 187,
     "dokumen-arsip-resmi": 161,
-    "pertunjukan-media": 95,
     "ekonomi-keuangan": 182,
     "politik-pemerintahan": 236,
     "business": 58,
-    "militer-pertahanan": 185,
     "media-berita-jurnalistik": 192,
     "ilmu-sosial": 178,
     "pendidikan-pembelajaran": 238,
@@ -37,7 +42,6 @@
     "game-hiburan-interaktif": 62,
     "media-digital-audiovisual": 62,
     "informasi-dokumentasi": 191,
-    "penelitian-publikasi": 74,
     "jenis-buku-karya": 126,
     "sastra-fiksi": 234,
     "gaming": 116,
@@ -45,11 +49,8 @@
     "arsitektur-pembangunan": 234,
     "transportasi-pariwisata": 125,
     "olahraga-ilmu-gerak": 81,
-    "kedokteran-kesehatan": 130,
     "komik-bergambar": 25,
-    "pertanian-pangan": 67,
-    "teknik-rekayasa": 92,
     "science": 114
   },
-  "updated_at": "2026-12-06T19:51:48.682Z"
+  "updated_at": "2026-12-07T02:14:58.648Z"
 }
