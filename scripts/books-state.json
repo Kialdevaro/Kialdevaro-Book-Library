@@ -1,5 +1,5 @@
 {
-  "queryCursor": 38,
+  "queryCursor": 54,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -36,18 +36,18 @@
     "gaming::esports": 40,
     "business::business": 40,
     "business::finance": 40,
-    "kedokteran-kesehatan::public health epidemiology nutrition": 120,
-    "kedokteran-kesehatan::psychiatry nursing dentistry": 40,
-    "pertanian-pangan::agronomy horticulture forestry": 40,
-    "pertanian-pangan::animal husbandry aquaculture": 40,
-    "pertanian-pangan::food technology nutrition food security": 0,
-    "pertanian-pangan::organic farming hydroponics": 40,
-    "bahasa-linguistik::linguistics phonetics syntax semantics": 40,
-    "bahasa-linguistik::dictionary grammar translation": 120,
-    "bahasa-linguistik::indonesian language world languages": 40,
-    "bahasa-linguistik::computational linguistics philology": 0,
-    "pendidikan-pembelajaran::pedagogy curriculum teaching": 120,
-    "pendidikan-pembelajaran::educational psychology technology": 120,
+    "kedokteran-kesehatan::public health epidemiology nutrition": 0,
+    "kedokteran-kesehatan::psychiatry nursing dentistry": 0,
+    "pertanian-pangan::agronomy horticulture forestry": 0,
+    "pertanian-pangan::animal husbandry aquaculture": 0,
+    "pertanian-pangan::food technology nutrition food security": 40,
+    "pertanian-pangan::organic farming hydroponics": 0,
+    "bahasa-linguistik::linguistics phonetics syntax semantics": 0,
+    "bahasa-linguistik::dictionary grammar translation": 0,
+    "bahasa-linguistik::indonesian language world languages": 0,
+    "bahasa-linguistik::computational linguistics philology": 40,
+    "pendidikan-pembelajaran::pedagogy curriculum teaching": 160,
+    "pendidikan-pembelajaran::educational psychology technology": 160,
     "pendidikan-pembelajaran::early childhood vocational education": 120,
     "pendidikan-pembelajaran::learning methods evaluation": 120,
     "informasi-dokumentasi::library science archival science": 120,
@@ -172,10 +172,10 @@
     "komputer-teknologi::data science blockchain game dev": 0,
     "teknik-rekayasa::civil mechanical electrical engineering": 120,
     "teknik-rekayasa::aerospace automotive robotics": 40,
-    "teknik-rekayasa::chemical materials industrial engineering": 80,
-    "teknik-rekayasa::telecommunications biomedical engineering": 80,
-    "kedokteran-kesehatan::human anatomy physiology pathology": 80,
-    "kedokteran-kesehatan::pharmacology medicine surgery": 80
+    "teknik-rekayasa::chemical materials industrial engineering": 120,
+    "teknik-rekayasa::telecommunications biomedical engineering": 0,
+    "kedokteran-kesehatan::human anatomy physiology pathology": 120,
+    "kedokteran-kesehatan::pharmacology medicine surgery": 120
   },
-  "last_run": "2026-12-11T22:51:28.306Z"
+  "last_run": "2026-12-12T13:38:27.239Z"
 }

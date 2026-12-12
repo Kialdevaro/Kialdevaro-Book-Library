@@ -1,5 +1,3808 @@
 [
   {
+    "id": "ol__works_OL4103857W",
+    "google_id": "",
+    "title": "The Westing Game",
+    "subtitle": "",
+    "authors": [
+      "Ellen Raskin"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1978",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6973801-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL4103857W",
+    "preview_link": "https://openlibrary.org/works/OL4103857W",
+    "added_at": "2026-12-03T23:51:46.858Z",
+    "updated_at": "2026-12-03T23:51:46.858Z"
+  },
+  {
+    "id": "ol__works_OL1593567W",
+    "google_id": "",
+    "title": "Games People Play",
+    "subtitle": "",
+    "authors": [
+      "Eric Berne"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1964",
+    "page_count": 0,
+    "language": "rus",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8281189-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL1593567W",
+    "preview_link": "https://openlibrary.org/works/OL1593567W",
+    "added_at": "2026-12-03T23:51:45.858Z",
+    "updated_at": "2026-12-03T23:51:45.858Z"
+  },
+  {
+    "id": "ol__works_OL5278311W",
+    "google_id": "",
+    "title": "The most dangerous game",
+    "subtitle": "",
+    "authors": [
+      "Richard Connell"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1990",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8561531-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5278311W",
+    "preview_link": "https://openlibrary.org/works/OL5278311W",
+    "added_at": "2026-12-03T23:51:44.858Z",
+    "updated_at": "2026-12-03T23:51:44.858Z"
+  },
+  {
+    "id": "ol__works_OL15518787W",
+    "google_id": "",
+    "title": "The Hunger Games Trilogy (Hunger Games / Catching Fire / Mockingjay)",
+    "subtitle": "",
+    "authors": [
+      "Suzanne Collins"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2010",
+    "page_count": 0,
+    "language": "pol",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12878880-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15518787W",
+    "preview_link": "https://openlibrary.org/works/OL15518787W",
+    "added_at": "2026-12-03T23:51:43.858Z",
+    "updated_at": "2026-12-03T23:51:43.858Z"
+  },
+  {
+    "id": "ol__works_OL49488W",
+    "google_id": "",
+    "title": "Ender's Game",
+    "subtitle": "",
+    "authors": [
+      "Orson Scott Card"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1985",
+    "page_count": 0,
+    "language": "rus",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12996033-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL49488W",
+    "preview_link": "https://openlibrary.org/works/OL49488W",
+    "added_at": "2026-12-03T23:51:42.858Z",
+    "updated_at": "2026-12-03T23:51:42.858Z"
+  },
+  {
+    "id": "ol__works_OL20032935W",
+    "google_id": "",
+    "title": "The Hating Game",
+    "subtitle": "",
+    "authors": [
+      "Sally Thorne"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9247684-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20032935W",
+    "preview_link": "https://openlibrary.org/works/OL20032935W",
+    "added_at": "2026-12-03T23:51:41.858Z",
+    "updated_at": "2026-12-03T23:51:41.858Z"
+  },
+  {
+    "id": "ol__works_OL21692056W",
+    "google_id": "",
+    "title": "The Inheritance Games",
+    "subtitle": "",
+    "authors": [
+      "Jennifer Lynn Barnes"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2020",
+    "page_count": 0,
+    "language": "pol",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10472357-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21692056W",
+    "preview_link": "https://openlibrary.org/works/OL21692056W",
+    "added_at": "2026-12-03T23:51:40.858Z",
+    "updated_at": "2026-12-03T23:51:40.858Z"
+  },
+  {
+    "id": "ol__works_OL5735363W",
+    "google_id": "",
+    "title": "The Hunger Games",
+    "subtitle": "",
+    "authors": [
+      "Suzanne Collins"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2008",
+    "page_count": 0,
+    "language": "dut",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12646537-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5735363W",
+    "preview_link": "https://openlibrary.org/works/OL5735363W",
+    "added_at": "2026-12-03T23:51:39.858Z",
+    "updated_at": "2026-12-03T23:51:39.858Z"
+  },
+  {
+    "id": "ol__works_OL25515697W",
+    "google_id": "",
+    "title": "Twisted Games",
+    "subtitle": "",
+    "authors": [
+      "Ana Huang"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2021",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12821465-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL25515697W",
+    "preview_link": "https://openlibrary.org/works/OL25515697W",
+    "added_at": "2026-12-03T23:51:38.858Z",
+    "updated_at": "2026-12-03T23:51:38.858Z"
+  },
+  {
+    "id": "ol__works_OL8286597W",
+    "google_id": "",
+    "title": "How To Win At Video Games",
+    "subtitle": "",
+    "authors": [
+      "Editors of Consumer Guide"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1982",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8165298-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8286597W",
+    "preview_link": "https://openlibrary.org/works/OL8286597W",
+    "added_at": "2026-12-03T23:51:37.858Z",
+    "updated_at": "2026-12-03T23:51:37.858Z"
+  },
+  {
+    "id": "ol__works_OL21275133W",
+    "google_id": "",
+    "title": "Video Game Marketing",
+    "subtitle": "",
+    "authors": [
+      "Peter Zackariasson",
+      "Mikolaj Dymek"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13980025-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21275133W",
+    "preview_link": "https://openlibrary.org/works/OL21275133W",
+    "added_at": "2026-12-03T23:51:36.858Z",
+    "updated_at": "2026-12-03T23:51:36.858Z"
+  },
+  {
+    "id": "ol__works_OL17891944W",
+    "google_id": "",
+    "title": "Video games",
+    "subtitle": "",
+    "authors": [
+      "Kevin Cunningham"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8204903-M.jpg",
+    "description": "Karya berjudul \"Video games\" disusun oleh Kevin Cunningham yang diterbitkan pada tahun 2014 dan dikelompokkan ke dalam rak 33. Game & Hiburan Interaktif (topik indeks: video game history game design). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik video game history game design pada bidang 33. Game & Hiburan Interaktif, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 33. Game & Hiburan Interaktif. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Gaming, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Gaming.",
+    "info_url": "https://openlibrary.org/works/OL17891944W",
+    "preview_link": "https://openlibrary.org/works/OL17891944W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:51:35.858Z",
+    "updated_at": "2026-12-03T23:51:35.858Z"
+  },
+  {
+    "id": "ol__works_OL20007015W",
+    "google_id": "",
+    "title": "The big bad world of concept art for video games",
+    "subtitle": "",
+    "authors": [
+      "Eliott Lilly"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2015",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13114627-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20007015W",
+    "preview_link": "https://openlibrary.org/works/OL20007015W",
+    "added_at": "2026-12-03T23:51:34.858Z",
+    "updated_at": "2026-12-03T23:51:34.858Z"
+  },
+  {
+    "id": "ol__works_OL20314777W",
+    "google_id": "",
+    "title": "The Video Game Debate",
+    "subtitle": "",
+    "authors": [
+      "Thorsten Quandt",
+      "Rachel Kowert"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2015",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8975832-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20314777W",
+    "preview_link": "https://openlibrary.org/works/OL20314777W",
+    "added_at": "2026-12-03T23:51:33.858Z",
+    "updated_at": "2026-12-03T23:51:33.858Z"
+  },
+  {
+    "id": "ol__works_OL24138173W",
+    "google_id": "",
+    "title": "Interactive Stories and Video Game Art",
+    "subtitle": "",
+    "authors": [
+      "Chris Solarski"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10535113-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL24138173W",
+    "preview_link": "https://openlibrary.org/works/OL24138173W",
+    "added_at": "2026-12-03T23:51:32.858Z",
+    "updated_at": "2026-12-03T23:51:32.858Z"
+  },
+  {
+    "id": "ol__works_OL21103726W",
+    "google_id": "",
+    "title": "Video Game Design",
+    "subtitle": "",
+    "authors": [
+      "Michael Salmond"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12594136-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21103726W",
+    "preview_link": "https://openlibrary.org/works/OL21103726W",
+    "added_at": "2026-12-03T23:51:31.858Z",
+    "updated_at": "2026-12-03T23:51:31.858Z"
+  },
+  {
+    "id": "ol__works_OL19985560W",
+    "google_id": "",
+    "title": "Halo",
+    "subtitle": "",
+    "authors": [
+      "Christopher Schlerf"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13437246-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL19985560W",
+    "preview_link": "https://openlibrary.org/works/OL19985560W",
+    "added_at": "2026-12-03T23:51:30.858Z",
+    "updated_at": "2026-12-03T23:51:30.858Z"
+  },
+  {
+    "id": "ol__works_OL5847332W",
+    "google_id": "",
+    "title": "Half-real",
+    "subtitle": "",
+    "authors": [
+      "Jesper Juul"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2005",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/150081-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5847332W",
+    "preview_link": "https://openlibrary.org/works/OL5847332W",
+    "added_at": "2026-12-03T23:51:29.858Z",
+    "updated_at": "2026-12-03T23:51:29.858Z"
+  },
+  {
+    "id": "ol__works_OL16521213W",
+    "google_id": "",
+    "title": "The art of video games",
+    "subtitle": "",
+    "authors": [
+      "Chris Melissinos",
+      "Patrick O'Rourke"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2012",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12187576-M.jpg",
+    "description": "Karya berjudul \"The art of video games\" disusun oleh Chris Melissinos, Patrick O'Rourke yang diterbitkan pada tahun 2012 dan dikelompokkan ke dalam rak 33. Game & Hiburan Interaktif (topik indeks: video game history game design). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik video game history game design pada bidang 33. Game & Hiburan Interaktif, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 33. Game & Hiburan Interaktif. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Gaming, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Gaming.",
+    "info_url": "https://openlibrary.org/works/OL16521213W",
+    "preview_link": "https://openlibrary.org/works/OL16521213W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:51:28.858Z",
+    "updated_at": "2026-12-03T23:51:28.858Z"
+  },
+  {
+    "id": "ol__works_OL15697369W",
+    "google_id": "",
+    "title": "Extra lives",
+    "subtitle": "",
+    "authors": [
+      "Tom Bissell"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2010",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6794625-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15697369W",
+    "preview_link": "https://openlibrary.org/works/OL15697369W",
+    "added_at": "2026-12-03T23:51:27.858Z",
+    "updated_at": "2026-12-03T23:51:27.858Z"
+  },
+  {
+    "id": "ol__works_OL15531077W",
+    "google_id": "",
+    "title": "Extra lives",
+    "subtitle": "",
+    "authors": [
+      "Tom Bissell"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2010",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9516554-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15531077W",
+    "preview_link": "https://openlibrary.org/works/OL15531077W",
+    "added_at": "2026-12-03T23:51:26.858Z",
+    "updated_at": "2026-12-03T23:51:26.858Z"
+  },
+  {
+    "id": "ol__works_OL20343613W",
+    "google_id": "",
+    "title": "Music In Video Games",
+    "subtitle": "",
+    "authors": [
+      "K. J. Donnelly",
+      "William Gibbons",
+      "Neil Lerner"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9008569-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20343613W",
+    "preview_link": "https://openlibrary.org/works/OL20343613W",
+    "added_at": "2026-12-03T23:51:25.858Z",
+    "updated_at": "2026-12-03T23:51:25.858Z"
+  },
+  {
+    "id": "ol__works_OL18221406W",
+    "google_id": "",
+    "title": "Playing video games",
+    "subtitle": "",
+    "authors": [
+      "Peter Vorderer",
+      "Jennings Bryant"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2006",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1522969-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL18221406W",
+    "preview_link": "https://openlibrary.org/works/OL18221406W",
+    "added_at": "2026-12-03T23:51:24.858Z",
+    "updated_at": "2026-12-03T23:51:24.858Z"
+  },
+  {
+    "id": "ol__works_OL2008633W",
+    "google_id": "",
+    "title": "What Video Games Have to Teach Us About Learning and Literacy",
+    "subtitle": "",
+    "authors": [
+      "James Paul Gee"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2003",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/753233-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2008633W",
+    "preview_link": "https://openlibrary.org/works/OL2008633W",
+    "added_at": "2026-12-03T23:51:23.858Z",
+    "updated_at": "2026-12-03T23:51:23.858Z"
+  },
+  {
+    "id": "ol__works_OL3532958W",
+    "google_id": "",
+    "title": "The Encyclopedia of Arcade Video Games",
+    "subtitle": "",
+    "authors": [
+      "Bill Kurtz"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2003",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6715495-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3532958W",
+    "preview_link": "https://openlibrary.org/works/OL3532958W",
+    "added_at": "2026-12-03T23:51:22.858Z",
+    "updated_at": "2026-12-03T23:51:22.858Z"
+  },
+  {
+    "id": "ol__works_OL4653191W",
+    "google_id": "",
+    "title": "The ultimate guide to video game writing and design",
+    "subtitle": "",
+    "authors": [
+      "Flint Dille",
+      "John Zuur Platten"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2006",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/841030-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL4653191W",
+    "preview_link": "https://openlibrary.org/works/OL4653191W",
+    "added_at": "2026-12-03T23:51:21.858Z",
+    "updated_at": "2026-12-03T23:51:21.858Z"
+  },
+  {
+    "id": "ol__works_OL19942542W",
+    "google_id": "",
+    "title": "Replay",
+    "subtitle": "",
+    "authors": [
+      "Tristan Donovan"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2010",
+    "page_count": 0,
+    "language": "spa",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12176601-M.jpg",
+    "description": "Karya berjudul \"Replay\" disusun oleh Tristan Donovan yang diterbitkan pada tahun 2010 dan dikelompokkan ke dalam rak 33. Game & Hiburan Interaktif (topik indeks: video game history game design). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik video game history game design pada bidang 33. Game & Hiburan Interaktif, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 33. Game & Hiburan Interaktif. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Gaming, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Gaming.",
+    "info_url": "https://openlibrary.org/works/OL19942542W",
+    "preview_link": "https://openlibrary.org/works/OL19942542W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:51:20.858Z",
+    "updated_at": "2026-12-03T23:51:20.858Z"
+  },
+  {
+    "id": "ol__works_OL18603970W",
+    "google_id": "",
+    "title": "Video game design foundations",
+    "subtitle": "",
+    "authors": [
+      "D. Michael Ploor"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2011",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9025770-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL18603970W",
+    "preview_link": "https://openlibrary.org/works/OL18603970W",
+    "added_at": "2026-12-03T23:51:19.858Z",
+    "updated_at": "2026-12-03T23:51:19.858Z"
+  },
+  {
+    "id": "ol__works_OL20369916W",
+    "google_id": "",
+    "title": "The Crazy Careers of Video Game Designers",
+    "subtitle": "",
+    "authors": [
+      "Arie Kaplan"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2013",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9037284-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20369916W",
+    "preview_link": "https://openlibrary.org/works/OL20369916W",
+    "added_at": "2026-12-03T23:51:18.858Z",
+    "updated_at": "2026-12-03T23:51:18.858Z"
+  },
+  {
+    "id": "ol__works_OL14906196W",
+    "google_id": "",
+    "title": "Goblins Don't Play Video Games",
+    "subtitle": "",
+    "authors": [
+      "Marcia Thornton Jones"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1999",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1318438-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL14906196W",
+    "preview_link": "https://openlibrary.org/works/OL14906196W",
+    "added_at": "2026-12-03T23:51:17.858Z",
+    "updated_at": "2026-12-03T23:51:17.858Z"
+  },
+  {
+    "id": "ol__works_OL12053310W",
+    "google_id": "",
+    "title": "The Ultimate History of Video Games",
+    "subtitle": "From Pong to Pokémon and Beyond",
+    "authors": [
+      "Steven L. Kent"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2001",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6668964-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL12053310W",
+    "preview_link": "https://openlibrary.org/works/OL12053310W",
+    "added_at": "2026-12-03T23:51:16.858Z",
+    "updated_at": "2026-12-03T23:51:16.858Z"
+  },
+  {
+    "id": "ol__works_OL25266889W",
+    "google_id": "",
+    "title": "Game Anim",
+    "subtitle": "",
+    "authors": [
+      "Jonathan Cooper"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13815012-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL25266889W",
+    "preview_link": "https://openlibrary.org/works/OL25266889W",
+    "added_at": "2026-12-03T23:51:15.858Z",
+    "updated_at": "2026-12-03T23:51:15.858Z"
+  },
+  {
+    "id": "ol__works_OL16538376W",
+    "google_id": "",
+    "title": "Level Up!",
+    "subtitle": "The Guide to Great Video Game Design",
+    "authors": [
+      "Scott Rogers"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2010",
+    "page_count": 0,
+    "language": "chi",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7083558-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL16538376W",
+    "preview_link": "https://openlibrary.org/works/OL16538376W",
+    "added_at": "2026-12-03T23:51:14.858Z",
+    "updated_at": "2026-12-03T23:51:14.858Z"
+  },
+  {
+    "id": "ol__works_OL1904156W",
+    "google_id": "",
+    "title": "The official I-hate-video games handbook",
+    "subtitle": "",
+    "authors": [
+      "Emily Prager"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1982",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL1904156W",
+    "preview_link": "https://openlibrary.org/works/OL1904156W",
+    "added_at": "2026-12-03T23:51:13.858Z",
+    "updated_at": "2026-12-03T23:51:13.858Z"
+  },
+  {
+    "id": "ol__works_OL21256643W",
+    "google_id": "",
+    "title": "Tabletop Game Design for Video Game Designers",
+    "subtitle": "",
+    "authors": [
+      "Ethan Ham"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2015",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12872678-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21256643W",
+    "preview_link": "https://openlibrary.org/works/OL21256643W",
+    "added_at": "2026-12-03T23:51:12.858Z",
+    "updated_at": "2026-12-03T23:51:12.858Z"
+  },
+  {
+    "id": "ol__works_OL19721368W",
+    "google_id": "",
+    "title": "Blood, sweat, and pixels",
+    "subtitle": "",
+    "authors": [
+      "Jason Schreier"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2017",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10216136-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL19721368W",
+    "preview_link": "https://openlibrary.org/works/OL19721368W",
+    "added_at": "2026-12-03T23:51:11.858Z",
+    "updated_at": "2026-12-03T23:51:11.858Z"
+  },
+  {
+    "id": "ol__works_OL20051776W",
+    "google_id": "",
+    "title": "Trapped in a video game",
+    "subtitle": "",
+    "authors": [
+      "Dustin Brady"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11145744-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20051776W",
+    "preview_link": "https://openlibrary.org/works/OL20051776W",
+    "added_at": "2026-12-03T23:51:10.858Z",
+    "updated_at": "2026-12-03T23:51:10.858Z"
+  },
+  {
+    "id": "ol__works_OL20051775W",
+    "google_id": "",
+    "title": "Trapped in a video game",
+    "subtitle": "",
+    "authors": [
+      "Dustin Brady"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "spa",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8755925-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20051775W",
+    "preview_link": "https://openlibrary.org/works/OL20051775W",
+    "added_at": "2026-12-03T23:51:09.858Z",
+    "updated_at": "2026-12-03T23:51:09.858Z"
+  },
+  {
+    "id": "ol__works_OL12775435W",
+    "google_id": "",
+    "title": "Understanding video games",
+    "subtitle": "",
+    "authors": [
+      "Simon Egenfeldt-Nielsen",
+      "Simon Egenfeldt-Nielson",
+      "Jonas Heide Smith",
+      "Susana Pajares Tosca"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2007",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/5471954-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL12775435W",
+    "preview_link": "https://openlibrary.org/works/OL12775435W",
+    "added_at": "2026-12-03T23:51:08.858Z",
+    "updated_at": "2026-12-03T23:51:08.858Z"
+  },
+  {
+    "id": "ol__works_OL17848539W",
+    "google_id": "",
+    "title": "Enlightenment now",
+    "subtitle": "the case for reason, science, humanism, and progress",
+    "authors": [
+      "Steven Pinker",
+      "Pablo Hermida Lazcano"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2018",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8147013-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL17848539W",
+    "preview_link": "https://openlibrary.org/works/OL17848539W",
+    "added_at": "2026-12-03T23:51:07.858Z",
+    "updated_at": "2026-12-03T23:51:07.858Z"
+  },
+  {
+    "id": "ol__works_OL15152112W",
+    "google_id": "",
+    "title": "Silver Burdett science",
+    "subtitle": "",
+    "authors": [
+      "G. Mallinson",
+      "J. Mallinson",
+      "C. Smallwood",
+      "George G. Mallinson"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1984",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6562639-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15152112W",
+    "preview_link": "https://openlibrary.org/works/OL15152112W",
+    "added_at": "2026-12-03T23:51:06.858Z",
+    "updated_at": "2026-12-03T23:51:06.858Z"
+  },
+  {
+    "id": "ol__works_OL2915925W",
+    "google_id": "",
+    "title": "Food science",
+    "subtitle": "",
+    "authors": [
+      "Norman N. Potter"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1968",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4434138-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2915925W",
+    "preview_link": "https://openlibrary.org/works/OL2915925W",
+    "added_at": "2026-12-03T23:51:05.858Z",
+    "updated_at": "2026-12-03T23:51:05.858Z"
+  },
+  {
+    "id": "ol__works_OL1826387W",
+    "google_id": "",
+    "title": "Introductory Mathematical Analysis",
+    "subtitle": "",
+    "authors": [
+      "Ernest F. Haeussler",
+      "Richard S. Paul"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1973",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10572268-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL1826387W",
+    "preview_link": "https://openlibrary.org/works/OL1826387W",
+    "added_at": "2026-12-03T23:51:04.858Z",
+    "updated_at": "2026-12-03T23:51:04.858Z"
+  },
+  {
+    "id": "ol__works_OL4301885W",
+    "google_id": "",
+    "title": "Applied mathematics for business, economics, and the social sciences",
+    "subtitle": "",
+    "authors": [
+      "Frank S. Budnick"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1979",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9935503-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL4301885W",
+    "preview_link": "https://openlibrary.org/works/OL4301885W",
+    "added_at": "2026-12-03T23:51:03.858Z",
+    "updated_at": "2026-12-03T23:51:03.858Z"
+  },
+  {
+    "id": "ol__works_OL2661659W",
+    "google_id": "",
+    "title": "Psychology",
+    "subtitle": "",
+    "authors": [
+      "Robert A. Baron"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1977",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1146622-M.jpg",
+    "description": "Karya berjudul \"Psychology\" disusun oleh Robert A. Baron yang diterbitkan pada tahun 1977 dan dikelompokkan ke dalam rak 26. Jenis Buku & Karya Tulis (topik indeks: reference book textbook guide). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik reference book textbook guide pada bidang 26. Jenis Buku & Karya Tulis, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 26. Jenis Buku & Karya Tulis. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL2661659W",
+    "preview_link": "https://openlibrary.org/works/OL2661659W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:51:02.858Z",
+    "updated_at": "2026-12-03T23:51:02.858Z"
+  },
+  {
+    "id": "ol__works_OL15142172W",
+    "google_id": "",
+    "title": "Holt science & technology life science.",
+    "subtitle": "",
+    "authors": [
+      "Holt, Rinehart and Winston, Inc."
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2000",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7238624-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15142172W",
+    "preview_link": "https://openlibrary.org/works/OL15142172W",
+    "added_at": "2026-12-03T23:51:01.858Z",
+    "updated_at": "2026-12-03T23:51:01.858Z"
+  },
+  {
+    "id": "ol__works_OL18199470W",
+    "google_id": "",
+    "title": "A Mind for Numbers",
+    "subtitle": "How to Excel at Math and Science",
+    "authors": [
+      "Barbara Oakley"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8352403-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL18199470W",
+    "preview_link": "https://openlibrary.org/works/OL18199470W",
+    "added_at": "2026-12-03T23:51:00.858Z",
+    "updated_at": "2026-12-03T23:51:00.858Z"
+  },
+  {
+    "id": "ol__works_OL15596858W",
+    "google_id": "",
+    "title": "The science of nutrition",
+    "subtitle": "",
+    "authors": [
+      "Janice Thompson",
+      "Janice Thompson",
+      "Melinda Manore",
+      "Linda Vaughan"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2007",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10679931-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15596858W",
+    "preview_link": "https://openlibrary.org/works/OL15596858W",
+    "added_at": "2026-12-03T23:50:59.858Z",
+    "updated_at": "2026-12-03T23:50:59.858Z"
+  },
+  {
+    "id": "ol__works_OL453947W",
+    "google_id": "",
+    "title": "The Science of Discworld",
+    "subtitle": "",
+    "authors": [
+      "Terry Pratchett",
+      "Ian Stewart",
+      "Jack Cohen",
+      "Ian Stewart"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1999",
+    "page_count": 0,
+    "language": "cze",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14646576-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL453947W",
+    "preview_link": "https://openlibrary.org/works/OL453947W",
+    "added_at": "2026-12-03T23:50:58.858Z",
+    "updated_at": "2026-12-03T23:50:58.858Z"
+  },
+  {
+    "id": "ol__works_OL8584971W",
+    "google_id": "",
+    "title": "Computer Science",
+    "subtitle": "",
+    "authors": [
+      "Carl French",
+      "C. S. French"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1989",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1572574-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8584971W",
+    "preview_link": "https://openlibrary.org/works/OL8584971W",
+    "added_at": "2026-12-03T23:50:57.858Z",
+    "updated_at": "2026-12-03T23:50:57.858Z"
+  },
+  {
+    "id": "ol__works_OL2747493W",
+    "google_id": "",
+    "title": "Environmental Science",
+    "subtitle": "A Global Concern",
+    "authors": [
+      "William P. Cunningham",
+      "Mary Ann Cunningham",
+      "Barbara Woodworth Saigo"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1990",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/54238-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2747493W",
+    "preview_link": "https://openlibrary.org/works/OL2747493W",
+    "added_at": "2026-12-03T23:50:56.858Z",
+    "updated_at": "2026-12-03T23:50:56.858Z"
+  },
+  {
+    "id": "ol__works_OL38494W",
+    "google_id": "",
+    "title": "Cryptonomicon",
+    "subtitle": "",
+    "authors": [
+      "Neal Stephenson"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1999",
+    "page_count": 0,
+    "language": "ger",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6424001-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL38494W",
+    "preview_link": "https://openlibrary.org/works/OL38494W",
+    "added_at": "2026-12-03T23:50:55.858Z",
+    "updated_at": "2026-12-03T23:50:55.858Z"
+  },
+  {
+    "id": "ol__works_OL3268935W",
+    "google_id": "",
+    "title": "Materials science and engineering",
+    "subtitle": "",
+    "authors": [
+      "William D. Callister"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1985",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4031224-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3268935W",
+    "preview_link": "https://openlibrary.org/works/OL3268935W",
+    "added_at": "2026-12-03T23:50:54.858Z",
+    "updated_at": "2026-12-03T23:50:54.858Z"
+  },
+  {
+    "id": "ol__works_OL17357767W",
+    "google_id": "",
+    "title": "Algorithms to Live By",
+    "subtitle": "The Computer Science of Human Decisions",
+    "authors": [
+      "Brian Christian",
+      "Tom Griffiths",
+      "Brian Christian"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8042539-M.jpg",
+    "description": "Karya berjudul \"Algorithms to Live By\" dengan subjudul \"The Computer Science of Human Decisions\" disusun oleh Brian Christian, Tom Griffiths, Brian Christian yang diterbitkan pada tahun 2016 dan dikelompokkan ke dalam rak 01. Ilmu Formal (topik indeks: algorithms computation theory). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik algorithms computation theory pada bidang 01. Ilmu Formal, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 01. Ilmu Formal. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL17357767W",
+    "preview_link": "https://openlibrary.org/works/OL17357767W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:50:53.858Z",
+    "updated_at": "2026-12-03T23:50:53.858Z"
+  },
+  {
+    "id": "ol__works_OL1960472W",
+    "google_id": "",
+    "title": "The Science Fiction Hall of Fame -- Volume One",
+    "subtitle": "",
+    "authors": [
+      "Robert Silverberg",
+      "Robert A. Heinlein",
+      "Arthur C. Clarke",
+      "Isaac Asimov"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1970",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6941459-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL1960472W",
+    "preview_link": "https://openlibrary.org/works/OL1960472W",
+    "added_at": "2026-12-03T23:50:52.858Z",
+    "updated_at": "2026-12-03T23:50:52.858Z"
+  },
+  {
+    "id": "ol__works_OL29606W",
+    "google_id": "",
+    "title": "Earth science",
+    "subtitle": "",
+    "authors": [
+      "Edward J. Tarbuck",
+      "Frederick K. Lutgens"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1976",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1108771-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL29606W",
+    "preview_link": "https://openlibrary.org/works/OL29606W",
+    "added_at": "2026-12-03T23:50:51.858Z",
+    "updated_at": "2026-12-03T23:50:51.858Z"
+  },
+  {
+    "id": "ol__works_OL15683431W",
+    "google_id": "",
+    "title": "Moonwalking with Einstein",
+    "subtitle": "",
+    "authors": [
+      "Joshua Foer",
+      "Mike Chamberlain (Narrator) Joshua Foer"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2000",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14426425-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15683431W",
+    "preview_link": "https://openlibrary.org/works/OL15683431W",
+    "added_at": "2026-12-03T23:50:50.858Z",
+    "updated_at": "2026-12-03T23:50:50.858Z"
+  },
+  {
+    "id": "ol__works_OL46214W",
+    "google_id": "",
+    "title": "The Intelligent Man's Guide to Science",
+    "subtitle": "",
+    "authors": [
+      "Isaac Asimov"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1960",
+    "page_count": 0,
+    "language": "rus",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13148661-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL46214W",
+    "preview_link": "https://openlibrary.org/works/OL46214W",
+    "added_at": "2026-12-03T23:50:49.858Z",
+    "updated_at": "2026-12-03T23:50:49.858Z"
+  },
+  {
+    "id": "ol__works_OL66393W",
+    "google_id": "",
+    "title": "Environmental science",
+    "subtitle": "",
+    "authors": [
+      "G. Tyler Miller",
+      "Scott Spoolman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1986",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10367950-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL66393W",
+    "preview_link": "https://openlibrary.org/works/OL66393W",
+    "added_at": "2026-12-03T23:50:48.858Z",
+    "updated_at": "2026-12-03T23:50:48.858Z"
+  },
+  {
+    "id": "ol__works_OL17879515W",
+    "google_id": "",
+    "title": "Make It Stick",
+    "subtitle": "",
+    "authors": [
+      "Peter C. Brown",
+      "Henry L. Roediger",
+      "Mark A. McDaniel"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8188891-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL17879515W",
+    "preview_link": "https://openlibrary.org/works/OL17879515W",
+    "added_at": "2026-12-03T23:50:47.858Z",
+    "updated_at": "2026-12-03T23:50:47.858Z"
+  },
+  {
+    "id": "ol__works_OL3902892W",
+    "google_id": "",
+    "title": "Influence",
+    "subtitle": "",
+    "authors": [
+      "Robert B. Cialdini"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1983",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/431011-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3902892W",
+    "preview_link": "https://openlibrary.org/works/OL3902892W",
+    "added_at": "2026-12-03T23:50:46.858Z",
+    "updated_at": "2026-12-03T23:50:46.858Z"
+  },
+  {
+    "id": "ol__works_OL59681W",
+    "google_id": "",
+    "title": "Great Sf Heinlein Bxs",
+    "subtitle": "",
+    "authors": [
+      "Robert A. Heinlein"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1980",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL59681W",
+    "preview_link": "https://openlibrary.org/works/OL59681W",
+    "added_at": "2026-12-03T23:50:44.858Z",
+    "updated_at": "2026-12-03T23:50:44.858Z"
+  },
+  {
+    "id": "ol__works_OL10951W",
+    "google_id": "",
+    "title": "Bad Science",
+    "subtitle": "",
+    "authors": [
+      "Ben Goldacre"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2008",
+    "page_count": 0,
+    "language": "ger",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6680603-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL10951W",
+    "preview_link": "https://openlibrary.org/works/OL10951W",
+    "added_at": "2026-12-03T23:50:43.858Z",
+    "updated_at": "2026-12-03T23:50:43.858Z"
+  },
+  {
+    "id": "ol__works_OL14996328W",
+    "google_id": "",
+    "title": "Fundamentals Of Electricity And Magnetism",
+    "subtitle": "",
+    "authors": [
+      "McGraw-Hill"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2001",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/5437853-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL14996328W",
+    "preview_link": "https://openlibrary.org/works/OL14996328W",
+    "added_at": "2026-12-03T23:50:42.858Z",
+    "updated_at": "2026-12-03T23:50:42.858Z"
+  },
+  {
+    "id": "ol__works_OL15899W",
+    "google_id": "",
+    "title": "Chaos",
+    "subtitle": "making a new science",
+    "authors": [
+      "James Gleick"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1987",
+    "page_count": 0,
+    "language": "fin",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/94249-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15899W",
+    "preview_link": "https://openlibrary.org/works/OL15899W",
+    "added_at": "2026-12-03T23:50:41.858Z",
+    "updated_at": "2026-12-03T23:50:41.858Z"
+  },
+  {
+    "id": "ol__works_OL3792044W",
+    "google_id": "",
+    "title": "The science of getting rich, or, financial success through creative thought",
+    "subtitle": "",
+    "authors": [
+      "Wallace D. Wattles",
+      "Ruth L Miller",
+      "Patricia J. Crane",
+      "Rick Nichols"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1910",
+    "page_count": 0,
+    "language": "spa",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/854989-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3792044W",
+    "preview_link": "https://openlibrary.org/works/OL3792044W",
+    "added_at": "2026-12-03T23:50:40.858Z",
+    "updated_at": "2026-12-03T23:50:40.858Z"
+  },
+  {
+    "id": "ol__works_OL477707W",
+    "google_id": "",
+    "title": "Chemistry",
+    "subtitle": "",
+    "authors": [
+      "James E. Brady"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1981",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/2425495-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL477707W",
+    "preview_link": "https://openlibrary.org/works/OL477707W",
+    "added_at": "2026-12-03T23:50:39.858Z",
+    "updated_at": "2026-12-03T23:50:39.858Z"
+  },
+  {
+    "id": "ol__works_OL3475311W",
+    "google_id": "",
+    "title": "The Chemistry of Death",
+    "subtitle": "",
+    "authors": [
+      "Simon Beckett"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2006",
+    "page_count": 0,
+    "language": "pol",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6932649-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3475311W",
+    "preview_link": "https://openlibrary.org/works/OL3475311W",
+    "added_at": "2026-12-03T23:50:38.858Z",
+    "updated_at": "2026-12-03T23:50:38.858Z"
+  },
+  {
+    "id": "ol__works_OL18661011W",
+    "google_id": "",
+    "title": "Chemistry3",
+    "subtitle": "",
+    "authors": [
+      "Andrew Burrows"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2009",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8877353-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL18661011W",
+    "preview_link": "https://openlibrary.org/works/OL18661011W",
+    "added_at": "2026-12-03T23:50:37.858Z",
+    "updated_at": "2026-12-03T23:50:37.858Z"
+  },
+  {
+    "id": "ol__works_OL4308060W",
+    "google_id": "",
+    "title": "Inorganic chemistry",
+    "subtitle": "",
+    "authors": [
+      "James E. Huheey",
+      "Ellen A. Keiter",
+      "Richard L. Keiter"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1975",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/25778-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL4308060W",
+    "preview_link": "https://openlibrary.org/works/OL4308060W",
+    "added_at": "2026-12-03T23:50:36.858Z",
+    "updated_at": "2026-12-03T23:50:36.858Z"
+  },
+  {
+    "id": "ol__works_OL16936216W",
+    "google_id": "",
+    "title": "Advances in clinical chemistry",
+    "subtitle": "",
+    "authors": [
+      "Gregory S. Makowski"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2004",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9664189-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL16936216W",
+    "preview_link": "https://openlibrary.org/works/OL16936216W",
+    "added_at": "2026-12-03T23:50:35.858Z",
+    "updated_at": "2026-12-03T23:50:35.858Z"
+  },
+  {
+    "id": "ol__works_OL120822W",
+    "google_id": "",
+    "title": "Advances in Heterocyclic Chemistry",
+    "subtitle": "",
+    "authors": [
+      "Alan R. Katritzky",
+      "Jeanne Mund Lagowski",
+      "A. J. Boulton"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1963",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/5030345-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL120822W",
+    "preview_link": "https://openlibrary.org/works/OL120822W",
+    "added_at": "2026-12-03T23:50:34.858Z",
+    "updated_at": "2026-12-03T23:50:34.858Z"
+  },
+  {
+    "id": "ol__works_OL8461950W",
+    "google_id": "",
+    "title": "A-level chemistry",
+    "subtitle": "",
+    "authors": [
+      "E. N. Ramsden"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1985",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/489387-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8461950W",
+    "preview_link": "https://openlibrary.org/works/OL8461950W",
+    "added_at": "2026-12-03T23:50:33.858Z",
+    "updated_at": "2026-12-03T23:50:33.858Z"
+  },
+  {
+    "id": "ol__works_OL2739810W",
+    "google_id": "",
+    "title": "Chemistry, A Molecular Approach",
+    "subtitle": "",
+    "authors": [
+      "Nivaldo J. Tro"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1996",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9640101-M.jpg",
+    "description": "Karya berjudul \"Chemistry, A Molecular Approach\" disusun oleh Nivaldo J. Tro yang diterbitkan pada tahun 1996 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: chemistry organic biochemistry). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik chemistry organic biochemistry pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL2739810W",
+    "preview_link": "https://openlibrary.org/works/OL2739810W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:50:32.858Z",
+    "updated_at": "2026-12-03T23:50:32.858Z"
+  },
+  {
+    "id": "ol__works_OL2739820W",
+    "google_id": "",
+    "title": "Introductory Chemistry",
+    "subtitle": "",
+    "authors": [
+      "Nivaldo J. Tro"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2002",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1108534-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2739820W",
+    "preview_link": "https://openlibrary.org/works/OL2739820W",
+    "added_at": "2026-12-03T23:50:31.858Z",
+    "updated_at": "2026-12-03T23:50:31.858Z"
+  },
+  {
+    "id": "ol__works_OL20849874W",
+    "google_id": "",
+    "title": "Objective NCERT at Your Fingertips for NEET-JEE - Chemistry",
+    "subtitle": "",
+    "authors": [
+      "Mtg"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10161252-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20849874W",
+    "preview_link": "https://openlibrary.org/works/OL20849874W",
+    "added_at": "2026-12-03T23:50:30.858Z",
+    "updated_at": "2026-12-03T23:50:30.858Z"
+  },
+  {
+    "id": "ol__works_OL529849W",
+    "google_id": "",
+    "title": "Chemistry",
+    "subtitle": "",
+    "authors": [
+      "Steven S. Zumdahl"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1900",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14431210-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL529849W",
+    "preview_link": "https://openlibrary.org/works/OL529849W",
+    "added_at": "2026-12-03T23:50:29.858Z",
+    "updated_at": "2026-12-03T23:50:29.858Z"
+  },
+  {
+    "id": "ol__works_OL2025022W",
+    "google_id": "",
+    "title": "General chemistry",
+    "subtitle": "",
+    "authors": [
+      "Darrell D. Ebbing"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1984",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6614686-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2025022W",
+    "preview_link": "https://openlibrary.org/works/OL2025022W",
+    "added_at": "2026-12-03T23:50:28.858Z",
+    "updated_at": "2026-12-03T23:50:28.858Z"
+  },
+  {
+    "id": "ol__works_OL4102856W",
+    "google_id": "",
+    "title": "Organic chemistry",
+    "subtitle": "",
+    "authors": [
+      "Robert Thornton Morrison",
+      "Robert Neilson Boyd"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1959",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/91362-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL4102856W",
+    "preview_link": "https://openlibrary.org/works/OL4102856W",
+    "added_at": "2026-12-03T23:50:27.858Z",
+    "updated_at": "2026-12-03T23:50:27.858Z"
+  },
+  {
+    "id": "ol__works_OL2762928W",
+    "google_id": "",
+    "title": "Fundamentals of analytical chemistry",
+    "subtitle": "",
+    "authors": [
+      "Douglas Arvid Skoog",
+      "Donald M. West"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1963",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7063702-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2762928W",
+    "preview_link": "https://openlibrary.org/works/OL2762928W",
+    "added_at": "2026-12-03T23:50:26.858Z",
+    "updated_at": "2026-12-03T23:50:26.858Z"
+  },
+  {
+    "id": "ol__works_OL3343325W",
+    "google_id": "",
+    "title": "General chemistry",
+    "subtitle": "",
+    "authors": [
+      "Ralph H. Petrucci",
+      "William S. Harwood",
+      "Geoffrey Herring",
+      "William S Harwood"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1972",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/90880-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3343325W",
+    "preview_link": "https://openlibrary.org/works/OL3343325W",
+    "added_at": "2026-12-03T23:50:25.858Z",
+    "updated_at": "2026-12-03T23:50:25.858Z"
+  },
+  {
+    "id": "ol__works_OL16667558W",
+    "google_id": "",
+    "title": "Organic chemistry",
+    "subtitle": "",
+    "authors": [
+      "Jonathan Clayden"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2001",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1134970-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL16667558W",
+    "preview_link": "https://openlibrary.org/works/OL16667558W",
+    "added_at": "2026-12-03T23:50:24.858Z",
+    "updated_at": "2026-12-03T23:50:24.858Z"
+  },
+  {
+    "id": "ol__works_OL2035450W",
+    "google_id": "",
+    "title": "Chemistry & chemical reactivity",
+    "subtitle": "",
+    "authors": [
+      "John C. Kotz",
+      "Paul Treichel",
+      "John Townsend"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1987",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/15250763-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2035450W",
+    "preview_link": "https://openlibrary.org/works/OL2035450W",
+    "added_at": "2026-12-03T23:50:23.858Z",
+    "updated_at": "2026-12-03T23:50:23.858Z"
+  },
+  {
+    "id": "ol__works_OL5265415W",
+    "google_id": "",
+    "title": "University chemistry",
+    "subtitle": "",
+    "authors": [
+      "Bruce H. Mahan",
+      "Bruce M. Mahan",
+      "Rollie J. Myers"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1965",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4470279-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5265415W",
+    "preview_link": "https://openlibrary.org/works/OL5265415W",
+    "added_at": "2026-12-03T23:50:22.858Z",
+    "updated_at": "2026-12-03T23:50:22.858Z"
+  },
+  {
+    "id": "ol__works_OL2736301W",
+    "google_id": "",
+    "title": "Organic Chemistry",
+    "subtitle": "",
+    "authors": [
+      "Ralph J. Fessenden",
+      "Joan S. Fessenden"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1979",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8577311-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2736301W",
+    "preview_link": "https://openlibrary.org/works/OL2736301W",
+    "added_at": "2026-12-03T23:50:21.858Z",
+    "updated_at": "2026-12-03T23:50:21.858Z"
+  },
+  {
+    "id": "ol__works_OL477706W",
+    "google_id": "",
+    "title": "General Chemistry",
+    "subtitle": "principles and structure",
+    "authors": [
+      "James E. Brady"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1975",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4089838-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL477706W",
+    "preview_link": "https://openlibrary.org/works/OL477706W",
+    "added_at": "2026-12-03T23:50:20.858Z",
+    "updated_at": "2026-12-03T23:50:20.858Z"
+  },
+  {
+    "id": "ol__works_OL25344431W",
+    "google_id": "",
+    "title": "Lessons in Chemistry",
+    "subtitle": "",
+    "authors": [
+      "Bonnie Garmus"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2022",
+    "page_count": 0,
+    "language": "spa",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12725772-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL25344431W",
+    "preview_link": "https://openlibrary.org/works/OL25344431W",
+    "added_at": "2026-12-03T23:50:19.858Z",
+    "updated_at": "2026-12-03T23:50:19.858Z"
+  },
+  {
+    "id": "ol__works_OL8420746W",
+    "google_id": "",
+    "title": "Perfect chemistry",
+    "subtitle": "",
+    "authors": [
+      "Simone Elkeles"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2008",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6954018-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8420746W",
+    "preview_link": "https://openlibrary.org/works/OL8420746W",
+    "added_at": "2026-12-03T23:50:18.858Z",
+    "updated_at": "2026-12-03T23:50:18.858Z"
+  },
+  {
+    "id": "ol__works_OL57249W",
+    "google_id": "",
+    "title": "Organic chemistry",
+    "subtitle": "",
+    "authors": [
+      "John E. McMurry"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1984",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/363623-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL57249W",
+    "preview_link": "https://openlibrary.org/works/OL57249W",
+    "added_at": "2026-12-03T23:50:17.858Z",
+    "updated_at": "2026-12-03T23:50:17.858Z"
+  },
+  {
+    "id": "ol__works_OL529850W",
+    "google_id": "",
+    "title": "Introductory Chemistry",
+    "subtitle": "A Foundation",
+    "authors": [
+      "Steven S. Zumdahl"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1990",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1333055-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL529850W",
+    "preview_link": "https://openlibrary.org/works/OL529850W",
+    "added_at": "2026-12-03T23:50:16.858Z",
+    "updated_at": "2026-12-03T23:50:16.858Z"
+  },
+  {
+    "id": "ol__works_OL8227669W",
+    "google_id": "",
+    "title": "Organic Chemistry",
+    "subtitle": "",
+    "authors": [
+      "T. W. Graham Solomons"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1976",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8314959-M.jpg",
+    "description": "Karya berjudul \"Organic Chemistry\" disusun oleh T. W. Graham Solomons yang diterbitkan pada tahun 1976 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: chemistry organic biochemistry). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik chemistry organic biochemistry pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL8227669W",
+    "preview_link": "https://openlibrary.org/works/OL8227669W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:50:15.858Z",
+    "updated_at": "2026-12-03T23:50:15.858Z"
+  },
+  {
+    "id": "ol__works_OL15130687W",
+    "google_id": "",
+    "title": "Chemistry",
+    "subtitle": "The Central Science",
+    "authors": [
+      "Theodore L. Brown",
+      "H. Eugene Lemay",
+      "Bruce E. Bursten",
+      "Catherine Murphy"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1977",
+    "page_count": 0,
+    "language": "ita",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9407725-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15130687W",
+    "preview_link": "https://openlibrary.org/works/OL15130687W",
+    "added_at": "2026-12-03T23:50:14.858Z",
+    "updated_at": "2026-12-03T23:50:14.858Z"
+  },
+  {
+    "id": "ol__works_OL15162736W",
+    "google_id": "",
+    "title": "Molecular cell biology",
+    "subtitle": "",
+    "authors": [
+      "Harvey Lodish"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1995",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/455604-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15162736W",
+    "preview_link": "https://openlibrary.org/works/OL15162736W",
+    "added_at": "2026-12-03T23:50:13.858Z",
+    "updated_at": "2026-12-03T23:50:13.858Z"
+  },
+  {
+    "id": "ol__works_OL2736176W",
+    "google_id": "",
+    "title": "Ecology and field biology",
+    "subtitle": "",
+    "authors": [
+      "Robert Leo Smith"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1966",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1072781-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2736176W",
+    "preview_link": "https://openlibrary.org/works/OL2736176W",
+    "added_at": "2026-12-03T23:50:12.858Z",
+    "updated_at": "2026-12-03T23:50:12.858Z"
+  },
+  {
+    "id": "ol__works_OL24416552W",
+    "google_id": "",
+    "title": "Complete NEET Guide Biology",
+    "subtitle": "",
+    "authors": [
+      "Mtg Editorial Board"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10962374-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL24416552W",
+    "preview_link": "https://openlibrary.org/works/OL24416552W",
+    "added_at": "2026-12-03T23:50:11.858Z",
+    "updated_at": "2026-12-03T23:50:11.858Z"
+  },
+  {
+    "id": "ol__works_OL2012527W",
+    "google_id": "",
+    "title": "Biology",
+    "subtitle": "",
+    "authors": [
+      "Peter H. Raven",
+      "George B. Johnson"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1986",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/446067-M.jpg",
+    "description": "Karya berjudul \"Biology\" disusun oleh Peter H. Raven, George B. Johnson yang diterbitkan pada tahun 1986 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: biology genetics ecology). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik biology genetics ecology pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL2012527W",
+    "preview_link": "https://openlibrary.org/works/OL2012527W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:50:10.858Z",
+    "updated_at": "2026-12-03T23:50:10.858Z"
+  },
+  {
+    "id": "ol__works_OL2012526W",
+    "google_id": "",
+    "title": "Biology of plants",
+    "subtitle": "",
+    "authors": [
+      "Peter H. Raven"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1970",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4245640-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2012526W",
+    "preview_link": "https://openlibrary.org/works/OL2012526W",
+    "added_at": "2026-12-03T23:50:09.858Z",
+    "updated_at": "2026-12-03T23:50:09.858Z"
+  },
+  {
+    "id": "ol__works_OL16465641W",
+    "google_id": "",
+    "title": "Molecular Cell Biology",
+    "subtitle": "",
+    "authors": [
+      "Harvey Lodish",
+      "Arnold Berk",
+      "Chris A. Kaiser",
+      "Monty Krieger"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1990",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7012054-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL16465641W",
+    "preview_link": "https://openlibrary.org/works/OL16465641W",
+    "added_at": "2026-12-03T23:50:08.858Z",
+    "updated_at": "2026-12-03T23:50:08.858Z"
+  },
+  {
+    "id": "ol__works_OL11662051W",
+    "google_id": "",
+    "title": "Brock, biology of microorganisms",
+    "subtitle": "",
+    "authors": [
+      "Michael T. Madigan"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2000",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/5493701-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL11662051W",
+    "preview_link": "https://openlibrary.org/works/OL11662051W",
+    "added_at": "2026-12-03T23:50:07.858Z",
+    "updated_at": "2026-12-03T23:50:07.858Z"
+  },
+  {
+    "id": "ol__works_OL20323609W",
+    "google_id": "",
+    "title": "Advances in Medicine and Biology",
+    "subtitle": "",
+    "authors": [
+      "Leon V. Berhardt"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8985511-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20323609W",
+    "preview_link": "https://openlibrary.org/works/OL20323609W",
+    "added_at": "2026-12-03T23:50:06.858Z",
+    "updated_at": "2026-12-03T23:50:06.858Z"
+  },
+  {
+    "id": "ol__works_OL1983086W",
+    "google_id": "",
+    "title": "Essential biology",
+    "subtitle": "",
+    "authors": [
+      "Neil Alexander Campbell",
+      "Jane B. Reece"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2000",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4310516-M.jpg",
+    "description": "Karya berjudul \"Essential biology\" disusun oleh Neil Alexander Campbell, Jane B. Reece yang diterbitkan pada tahun 2000 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: biology genetics ecology). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik biology genetics ecology pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL1983086W",
+    "preview_link": "https://openlibrary.org/works/OL1983086W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:50:05.858Z",
+    "updated_at": "2026-12-03T23:50:05.858Z"
+  },
+  {
+    "id": "ol__works_OL21435152W",
+    "google_id": "",
+    "title": "Campbell Biology",
+    "subtitle": "",
+    "authors": [
+      "Jackson, Robert B.",
+      "Lisa A. Urry",
+      "Michael L. Cain",
+      "Steven A. Wasserman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2010",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13179336-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21435152W",
+    "preview_link": "https://openlibrary.org/works/OL21435152W",
+    "added_at": "2026-12-03T23:50:04.858Z",
+    "updated_at": "2026-12-03T23:50:04.858Z"
+  },
+  {
+    "id": "ol__works_OL5255136W",
+    "google_id": "",
+    "title": "Cell and Molecular Biology",
+    "subtitle": "",
+    "authors": [
+      "Eduardo D. P. De Robertis",
+      "Eduardo M. F. de Robertis"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1980",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9098094-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5255136W",
+    "preview_link": "https://openlibrary.org/works/OL5255136W",
+    "added_at": "2026-12-03T23:50:03.858Z",
+    "updated_at": "2026-12-03T23:50:03.858Z"
+  },
+  {
+    "id": "ol__works_OL3245844W",
+    "google_id": "",
+    "title": "Brock biology of microorganisms",
+    "subtitle": "",
+    "authors": [
+      "Michael T. Madigan",
+      "Michael Madigan",
+      "John Martinko",
+      "Jack Parker"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1997",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4960448-M.jpg",
+    "description": "Karya berjudul \"Brock biology of microorganisms\" disusun oleh Michael T. Madigan, Michael Madigan, John Martinko, Jack Parker yang diterbitkan pada tahun 1997 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: biology genetics ecology). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik biology genetics ecology pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL3245844W",
+    "preview_link": "https://openlibrary.org/works/OL3245844W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:50:02.858Z",
+    "updated_at": "2026-12-03T23:50:02.858Z"
+  },
+  {
+    "id": "ol__works_OL3360782W",
+    "google_id": "",
+    "title": "Introductory plant biology",
+    "subtitle": "",
+    "authors": [
+      "Kingsley R. Stern"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1979",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/3862240-M.jpg",
+    "description": "Karya berjudul \"Introductory plant biology\" disusun oleh Kingsley R. Stern yang diterbitkan pada tahun 1979 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: biology genetics ecology). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik biology genetics ecology pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL3360782W",
+    "preview_link": "https://openlibrary.org/works/OL3360782W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:50:01.858Z",
+    "updated_at": "2026-12-03T23:50:01.858Z"
+  },
+  {
+    "id": "ol__works_OL2635882W",
+    "google_id": "",
+    "title": "Developmental biology",
+    "subtitle": "",
+    "authors": [
+      "Scott F. Gilbert"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1985",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/673983-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2635882W",
+    "preview_link": "https://openlibrary.org/works/OL2635882W",
+    "added_at": "2026-12-03T23:50:00.858Z",
+    "updated_at": "2026-12-03T23:50:00.858Z"
+  },
+  {
+    "id": "ol__works_OL21015217W",
+    "google_id": "",
+    "title": "International Review of Cell and Molecular Biology",
+    "subtitle": "",
+    "authors": [
+      "Kwang W. Jeon"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2008",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11653976-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21015217W",
+    "preview_link": "https://openlibrary.org/works/OL21015217W",
+    "added_at": "2026-12-03T23:49:59.858Z",
+    "updated_at": "2026-12-03T23:49:59.858Z"
+  },
+  {
+    "id": "ol__works_OL3535885W",
+    "google_id": "",
+    "title": "Botany",
+    "subtitle": "",
+    "authors": [
+      "James D. Mauseth"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1991",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/516902-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3535885W",
+    "preview_link": "https://openlibrary.org/works/OL3535885W",
+    "added_at": "2026-12-03T23:49:58.858Z",
+    "updated_at": "2026-12-03T23:49:58.858Z"
+  },
+  {
+    "id": "ol__works_OL17835813W",
+    "google_id": "",
+    "title": "Behave",
+    "subtitle": "The Biology of Humans at Our Best and Worst",
+    "authors": [
+      "Robert M. Sapolsky"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2017",
+    "page_count": 0,
+    "language": "ger",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8814831-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL17835813W",
+    "preview_link": "https://openlibrary.org/works/OL17835813W",
+    "added_at": "2026-12-03T23:49:57.858Z",
+    "updated_at": "2026-12-03T23:49:57.858Z"
+  },
+  {
+    "id": "ol__works_OL7938487W",
+    "google_id": "",
+    "title": "Essential Cell Biology",
+    "subtitle": "",
+    "authors": [
+      "Bruce Alberts",
+      "Dennis Bray",
+      "Karen Hopkin",
+      "Alexander D Johnson"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1997",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/613040-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL7938487W",
+    "preview_link": "https://openlibrary.org/works/OL7938487W",
+    "added_at": "2026-12-03T23:49:56.858Z",
+    "updated_at": "2026-12-03T23:49:56.858Z"
+  },
+  {
+    "id": "ol__works_OL3269846W",
+    "google_id": "",
+    "title": "Cell and Molecular Biology",
+    "subtitle": "concepts and experiments",
+    "authors": [
+      "Gerald Karp"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1996",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/301859-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3269846W",
+    "preview_link": "https://openlibrary.org/works/OL3269846W",
+    "added_at": "2026-12-03T23:49:55.858Z",
+    "updated_at": "2026-12-03T23:49:55.858Z"
+  },
+  {
+    "id": "ol__works_OL3005717W",
+    "google_id": "",
+    "title": "Marine biology",
+    "subtitle": "",
+    "authors": [
+      "Peter Castro",
+      "Michael E. Huber",
+      "Mike Huber"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1991",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4261271-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3005717W",
+    "preview_link": "https://openlibrary.org/works/OL3005717W",
+    "added_at": "2026-12-03T23:49:54.858Z",
+    "updated_at": "2026-12-03T23:49:54.858Z"
+  },
+  {
+    "id": "ol__works_OL2657845W",
+    "google_id": "",
+    "title": "Human Biology",
+    "subtitle": "",
+    "authors": [
+      "Sylvia S. Mader"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1988",
+    "page_count": 0,
+    "language": "und",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1087865-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2657845W",
+    "preview_link": "https://openlibrary.org/works/OL2657845W",
+    "added_at": "2026-12-03T23:49:53.858Z",
+    "updated_at": "2026-12-03T23:49:53.858Z"
+  },
+  {
+    "id": "ol__works_OL222777W",
+    "google_id": "",
+    "title": "Molecular biology of the gene",
+    "subtitle": "",
+    "authors": [
+      "James D. Watson",
+      "Nancy H. Hopkins",
+      "Jeffrey W. Roberts",
+      "Joan Argetsinger Steitz"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1965",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8696528-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL222777W",
+    "preview_link": "https://openlibrary.org/works/OL222777W",
+    "added_at": "2026-12-03T23:49:52.858Z",
+    "updated_at": "2026-12-03T23:49:52.858Z"
+  },
+  {
+    "id": "ol__works_OL1983083W",
+    "google_id": "",
+    "title": "Biology",
+    "subtitle": "Concepts and Connections",
+    "authors": [
+      "Neil Allison Campbell",
+      "Lawrence G. Mitchell",
+      "Jane B. Reece"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1994",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6386348-M.jpg",
+    "description": "Karya berjudul \"Biology\" dengan subjudul \"Concepts and Connections\" disusun oleh Neil Allison Campbell, Lawrence G. Mitchell, Jane B. Reece yang diterbitkan pada tahun 1994 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: biology genetics ecology). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik biology genetics ecology pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL1983083W",
+    "preview_link": "https://openlibrary.org/works/OL1983083W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:49:51.858Z",
+    "updated_at": "2026-12-03T23:49:51.858Z"
+  },
+  {
+    "id": "ol__works_OL1975314W",
+    "google_id": "",
+    "title": "Biology",
+    "subtitle": "",
+    "authors": [
+      "Cecie Starr",
+      "Christine Evers",
+      "Lisa Starr"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1991",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1274112-M.jpg",
+    "description": "Karya berjudul \"Biology\" disusun oleh Cecie Starr, Christine Evers, Lisa Starr yang diterbitkan pada tahun 1991 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: biology genetics ecology). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik biology genetics ecology pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL1975314W",
+    "preview_link": "https://openlibrary.org/works/OL1975314W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:49:50.858Z",
+    "updated_at": "2026-12-03T23:49:50.858Z"
+  },
+  {
+    "id": "ol__works_OL2657847W",
+    "google_id": "",
+    "title": "Biology",
+    "subtitle": "",
+    "authors": [
+      "Sylvia S. Mader"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1985",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9985242-M.jpg",
+    "description": "Karya berjudul \"Biology\" disusun oleh Sylvia S. Mader yang diterbitkan pada tahun 1985 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: biology genetics ecology). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik biology genetics ecology pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL2657847W",
+    "preview_link": "https://openlibrary.org/works/OL2657847W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:49:49.858Z",
+    "updated_at": "2026-12-03T23:49:49.858Z"
+  },
+  {
+    "id": "ol__works_OL24725587W",
+    "google_id": "",
+    "title": "Objective NCERT at your FINGERTIPS for NEET-AIIMS - Biology",
+    "subtitle": "",
+    "authors": [
+      "MTG Editorial Board"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2020",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11456192-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL24725587W",
+    "preview_link": "https://openlibrary.org/works/OL24725587W",
+    "added_at": "2026-12-03T23:49:48.858Z",
+    "updated_at": "2026-12-03T23:49:48.858Z"
+  },
+  {
+    "id": "ol__works_OL7938488W",
+    "google_id": "",
+    "title": "Molecular Biology of the Cell",
+    "subtitle": "",
+    "authors": [
+      "Bruce Alberts",
+      "Alexander Johnson",
+      "Julian Lewis",
+      "David O Morgan"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1983",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1547643-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL7938488W",
+    "preview_link": "https://openlibrary.org/works/OL7938488W",
+    "added_at": "2026-12-03T23:49:47.858Z",
+    "updated_at": "2026-12-03T23:49:47.858Z"
+  },
+  {
+    "id": "ol__works_OL1983087W",
+    "google_id": "",
+    "title": "Biology",
+    "subtitle": "",
+    "authors": [
+      "Neil Alexander Campbell"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1987",
+    "page_count": 0,
+    "language": "fre",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/581911-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL1983087W",
+    "preview_link": "https://openlibrary.org/works/OL1983087W",
+    "added_at": "2026-12-03T23:49:44.858Z",
+    "updated_at": "2026-12-03T23:49:44.858Z"
+  },
+  {
+    "id": "ol__works_OL3479951W",
+    "google_id": "",
+    "title": "Textbook of physical chemistry",
+    "subtitle": "",
+    "authors": [
+      "Samuel Glasstone"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1940",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6937475-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3479951W",
+    "preview_link": "https://openlibrary.org/works/OL3479951W",
+    "added_at": "2026-12-03T23:49:43.858Z",
+    "updated_at": "2026-12-03T23:49:43.858Z"
+  },
+  {
+    "id": "ol__works_OL16025198W",
+    "google_id": "",
+    "title": "Active physics",
+    "subtitle": "",
+    "authors": [
+      "Arthur Eisenkraft"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1998",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6724433-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL16025198W",
+    "preview_link": "https://openlibrary.org/works/OL16025198W",
+    "added_at": "2026-12-03T23:49:42.858Z",
+    "updated_at": "2026-12-03T23:49:42.858Z"
+  },
+  {
+    "id": "ol__works_OL2926772W",
+    "google_id": "",
+    "title": "Quantum physics",
+    "subtitle": "",
+    "authors": [
+      "Stephen Gasiorowicz"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1974",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1246721-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2926772W",
+    "preview_link": "https://openlibrary.org/works/OL2926772W",
+    "added_at": "2026-12-03T23:49:41.858Z",
+    "updated_at": "2026-12-03T23:49:41.858Z"
+  },
+  {
+    "id": "ol__works_OL29607W",
+    "google_id": "",
+    "title": "The earth",
+    "subtitle": "",
+    "authors": [
+      "Edward J. Tarbuck",
+      "Frederick K. Lutgens"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1984",
+    "page_count": 0,
+    "language": "spa",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/85210-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL29607W",
+    "preview_link": "https://openlibrary.org/works/OL29607W",
+    "added_at": "2026-12-03T23:49:40.858Z",
+    "updated_at": "2026-12-03T23:49:40.858Z"
+  },
+  {
+    "id": "ol__works_OL46355W",
+    "google_id": "",
+    "title": "Light, Magnetism, and Electricity",
+    "subtitle": "",
+    "authors": [
+      "Isaac Asimov"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1966",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10655842-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL46355W",
+    "preview_link": "https://openlibrary.org/works/OL46355W",
+    "added_at": "2026-12-03T23:49:39.858Z",
+    "updated_at": "2026-12-03T23:49:39.858Z"
+  },
+  {
+    "id": "ol__works_OL2752791W",
+    "google_id": "",
+    "title": "Physical geology",
+    "subtitle": "",
+    "authors": [
+      "Charles C. Plummer"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1979",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14647043-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2752791W",
+    "preview_link": "https://openlibrary.org/works/OL2752791W",
+    "added_at": "2026-12-03T23:49:38.858Z",
+    "updated_at": "2026-12-03T23:49:38.858Z"
+  },
+  {
+    "id": "ol__works_OL3488106W",
+    "google_id": "",
+    "title": "Matrices and tensors in physics",
+    "subtitle": "",
+    "authors": [
+      "A. W. Joshi"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1975",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14424703-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3488106W",
+    "preview_link": "https://openlibrary.org/works/OL3488106W",
+    "added_at": "2026-12-03T23:49:37.858Z",
+    "updated_at": "2026-12-03T23:49:37.858Z"
+  },
+  {
+    "id": "ol__works_OL514630W",
+    "google_id": "",
+    "title": "The Feynman Lectures on Physics",
+    "subtitle": "",
+    "authors": [
+      "Richard Phillips Feynman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1963",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/582109-M.jpg",
+    "description": "Karya berjudul \"The Feynman Lectures on Physics\" disusun oleh Richard Phillips Feynman yang diterbitkan pada tahun 1963 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: physics mechanics quantum). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik physics mechanics quantum pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL514630W",
+    "preview_link": "https://openlibrary.org/works/OL514630W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:49:36.858Z",
+    "updated_at": "2026-12-03T23:49:36.858Z"
+  },
+  {
+    "id": "ol__works_OL3481343W",
+    "google_id": "",
+    "title": "Concepts of modern physics",
+    "subtitle": "",
+    "authors": [
+      "Arthur Beiser"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1963",
+    "page_count": 0,
+    "language": "und",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/53264-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3481343W",
+    "preview_link": "https://openlibrary.org/works/OL3481343W",
+    "added_at": "2026-12-03T23:49:35.858Z",
+    "updated_at": "2026-12-03T23:49:35.858Z"
+  },
+  {
+    "id": "ol__works_OL3008951W",
+    "google_id": "",
+    "title": "Physical chemistry",
+    "subtitle": "",
+    "authors": [
+      "Gordon M. Barrow"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1961",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/53283-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3008951W",
+    "preview_link": "https://openlibrary.org/works/OL3008951W",
+    "added_at": "2026-12-03T23:49:34.858Z",
+    "updated_at": "2026-12-03T23:49:34.858Z"
+  },
+  {
+    "id": "ol__works_OL46388W",
+    "google_id": "",
+    "title": "Understanding Physics",
+    "subtitle": "",
+    "authors": [
+      "Isaac Asimov"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1966",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9300871-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL46388W",
+    "preview_link": "https://openlibrary.org/works/OL46388W",
+    "added_at": "2026-12-03T23:49:33.858Z",
+    "updated_at": "2026-12-03T23:49:33.858Z"
+  },
+  {
+    "id": "ol__works_OL8461625W",
+    "google_id": "",
+    "title": "A-level physics",
+    "subtitle": "",
+    "authors": [
+      "Roger Muncaster"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1981",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/489341-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8461625W",
+    "preview_link": "https://openlibrary.org/works/OL8461625W",
+    "added_at": "2026-12-03T23:49:32.858Z",
+    "updated_at": "2026-12-03T23:49:32.858Z"
+  },
+  {
+    "id": "ol__works_OL530928W",
+    "google_id": "",
+    "title": "Geology",
+    "subtitle": "",
+    "authors": [
+      "Stanley Chernicoff",
+      "Ramesh Venkatakrishnan",
+      "Donna Whitney"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1957",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9764030-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL530928W",
+    "preview_link": "https://openlibrary.org/works/OL530928W",
+    "added_at": "2026-12-03T23:49:31.858Z",
+    "updated_at": "2026-12-03T23:49:31.858Z"
+  },
+  {
+    "id": "ol__works_OL10483518W",
+    "google_id": "",
+    "title": "Advanced Level Physics",
+    "subtitle": "",
+    "authors": [
+      "Michael Nelkon",
+      "Philip Parker"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1958",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7256125-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL10483518W",
+    "preview_link": "https://openlibrary.org/works/OL10483518W",
+    "added_at": "2026-12-03T23:49:30.858Z",
+    "updated_at": "2026-12-03T23:49:30.858Z"
+  },
+  {
+    "id": "ol__works_OL20676292W",
+    "google_id": "",
+    "title": "Foundation Science Physics for Class 9",
+    "subtitle": "",
+    "authors": [
+      "H.C. Verma"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9346507-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20676292W",
+    "preview_link": "https://openlibrary.org/works/OL20676292W",
+    "added_at": "2026-12-03T23:49:29.858Z",
+    "updated_at": "2026-12-03T23:49:29.858Z"
+  },
+  {
+    "id": "ol__works_OL28942641W",
+    "google_id": "",
+    "title": "Physics Galaxy 2020-21",
+    "subtitle": "",
+    "authors": [
+      "Ashish Arora"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13210471-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL28942641W",
+    "preview_link": "https://openlibrary.org/works/OL28942641W",
+    "added_at": "2026-12-03T23:49:28.858Z",
+    "updated_at": "2026-12-03T23:49:28.858Z"
+  },
+  {
+    "id": "ol__works_OL2166736W",
+    "google_id": "",
+    "title": "Physics",
+    "subtitle": "",
+    "authors": [
+      "John D. Cutnell"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1989",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1243495-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2166736W",
+    "preview_link": "https://openlibrary.org/works/OL2166736W",
+    "added_at": "2026-12-03T23:49:27.858Z",
+    "updated_at": "2026-12-03T23:49:27.858Z"
+  },
+  {
+    "id": "ol__works_OL5921987W",
+    "google_id": "",
+    "title": "Thinking Physics",
+    "subtitle": "",
+    "authors": [
+      "Lewis C. Epstein",
+      "Paul G. Hewitt"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1979",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/713866-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5921987W",
+    "preview_link": "https://openlibrary.org/works/OL5921987W",
+    "added_at": "2026-12-03T23:49:26.858Z",
+    "updated_at": "2026-12-03T23:49:26.858Z"
+  },
+  {
+    "id": "ol__works_OL65070W",
+    "google_id": "",
+    "title": "College physics",
+    "subtitle": "",
+    "authors": [
+      "Raymond A. Serway",
+      "Jerry S. Faughn",
+      "Chris Vuille"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1985",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1063883-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL65070W",
+    "preview_link": "https://openlibrary.org/works/OL65070W",
+    "added_at": "2026-12-03T23:49:25.858Z",
+    "updated_at": "2026-12-03T23:49:25.858Z"
+  },
+  {
+    "id": "ol__works_OL151632W",
+    "google_id": "",
+    "title": "Physics",
+    "subtitle": "",
+    "authors": [
+      "Aristotle"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1472",
+    "page_count": 0,
+    "language": "gre",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7145464-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL151632W",
+    "preview_link": "https://openlibrary.org/works/OL151632W",
+    "added_at": "2026-12-03T23:49:24.858Z",
+    "updated_at": "2026-12-03T23:49:24.858Z"
+  },
+  {
+    "id": "ol__works_OL3258255W",
+    "google_id": "",
+    "title": "The Tao of Physics",
+    "subtitle": "",
+    "authors": [
+      "Fritjof Capra"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1975",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6981251-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3258255W",
+    "preview_link": "https://openlibrary.org/works/OL3258255W",
+    "added_at": "2026-12-03T23:49:23.858Z",
+    "updated_at": "2026-12-03T23:49:23.858Z"
+  },
+  {
+    "id": "ol__works_OL3239744W",
+    "google_id": "",
+    "title": "Physical chemistry",
+    "subtitle": "",
+    "authors": [
+      "Robert A. Alberty",
+      "Robert J. Sibley",
+      "Farrington Daniels"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1955",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/3963744-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3239744W",
+    "preview_link": "https://openlibrary.org/works/OL3239744W",
+    "added_at": "2026-12-03T23:49:21.858Z",
+    "updated_at": "2026-12-03T23:49:21.858Z"
+  },
+  {
+    "id": "ol__works_OL4797379W",
+    "google_id": "",
+    "title": "University physics",
+    "subtitle": "",
+    "authors": [
+      "Francis Weston Sears",
+      "Mark Waldo Zemansky",
+      "Hugh D. Young",
+      "Roger A. Freedman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1949",
+    "page_count": 0,
+    "language": "kor",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8349382-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL4797379W",
+    "preview_link": "https://openlibrary.org/works/OL4797379W",
+    "added_at": "2026-12-03T23:49:20.858Z",
+    "updated_at": "2026-12-03T23:49:20.858Z"
+  },
+  {
+    "id": "ol__works_OL1907523W",
+    "google_id": "",
+    "title": "Physical chemistry",
+    "subtitle": "",
+    "authors": [
+      "Peter W. Atkins",
+      "Julio De Paula"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1978",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/455659-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL1907523W",
+    "preview_link": "https://openlibrary.org/works/OL1907523W",
+    "added_at": "2026-12-03T23:49:18.858Z",
+    "updated_at": "2026-12-03T23:49:18.858Z"
+  },
+  {
+    "id": "ol__works_OL85336W",
+    "google_id": "",
+    "title": "Physics",
+    "subtitle": "",
+    "authors": [
+      "Douglas C. Giancoli"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1980",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9153769-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL85336W",
+    "preview_link": "https://openlibrary.org/works/OL85336W",
+    "added_at": "2026-12-03T23:49:17.858Z",
+    "updated_at": "2026-12-03T23:49:17.858Z"
+  },
+  {
+    "id": "ol__works_OL1930743W",
+    "google_id": "",
+    "title": "Conceptual physics",
+    "subtitle": "",
+    "authors": [
+      "Paul G. Hewitt"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1971",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7065516-M.jpg",
+    "description": "Karya berjudul \"Conceptual physics\" disusun oleh Paul G. Hewitt yang diterbitkan pada tahun 1971 dan dikelompokkan ke dalam rak 02. Ilmu Alam (topik indeks: physics mechanics quantum). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik physics mechanics quantum pada bidang 02. Ilmu Alam, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 02. Ilmu Alam. Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik undefined pada bidang Sains, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup Sains.",
+    "info_url": "https://openlibrary.org/works/OL1930743W",
+    "preview_link": "https://openlibrary.org/works/OL1930743W",
+    "ia_identifier": "",
+    "embed_url": "",
+    "added_at": "2026-12-03T23:49:16.858Z",
+    "updated_at": "2026-12-03T23:49:16.858Z"
+  },
+  {
+    "id": "ol__works_OL2538490W",
+    "google_id": "",
+    "title": "Fundamentals of physics",
+    "subtitle": "",
+    "authors": [
+      "David Halliday",
+      "Robert Resnick",
+      "Jearl Walker"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1970",
+    "page_count": 0,
+    "language": "por",
+    "theme": "science",
+    "theme_label": "Sains",
+    "categories": [
+      "Sains"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1246724-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2538490W",
+    "preview_link": "https://openlibrary.org/works/OL2538490W",
+    "added_at": "2026-12-03T23:49:15.858Z",
+    "updated_at": "2026-12-03T23:49:15.858Z"
+  },
+  {
     "id": "ol__works_OL19836917W",
     "google_id": "",
     "title": "Concepts of physics",
