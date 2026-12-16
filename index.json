@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 9436,
+  "total_books": 9791,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -15,26 +15,29 @@
     "books-10.json"
   ],
   "themes": {
+    "sejarah-peradaban": 374,
+    "bisnis-manajemen": 269,
+    "hukum-keadilan": 358,
+    "ekonomi-keuangan": 358,
+    "pertunjukan-media": 155,
+    "ilmu-interdisipliner": 279,
+    "arsip-objek-sumber-daya": 160,
+    "politik-pemerintahan": 474,
     "budaya-peradaban": 477,
-    "ilmu-sosial": 325,
+    "ilmu-sosial": 354,
     "ilmu-alam": 365,
     "komputer-teknologi": 160,
     "ilmu-formal": 462,
     "arsitektur-pembangunan": 413,
     "seni-rupa-desain": 161,
-    "pertunjukan-media": 155,
-    "arsip-objek-sumber-daya": 160,
     "bahasa-linguistik": 192,
-    "bisnis-manajemen": 269,
     "profesi-keterampilan": 287,
     "media-digital-audiovisual": 122,
     "penelitian-publikasi": 74,
     "dokumen-arsip-resmi": 280,
-    "sejarah-peradaban": 344,
     "media-berita-jurnalistik": 313,
     "sastra-fiksi": 471,
     "jenis-buku-karya": 201,
-    "ilmu-interdisipliner": 279,
     "informasi-dokumentasi": 362,
     "transportasi-pariwisata": 184,
     "militer-pertahanan": 267,
@@ -45,9 +48,6 @@
     "pertanian-pangan": 67,
     "kedokteran-kesehatan": 266,
     "teknik-rekayasa": 230,
-    "hukum-keadilan": 269,
-    "ekonomi-keuangan": 271,
-    "politik-pemerintahan": 354,
     "science": 114,
     "game-hiburan-interaktif": 89,
     "komik-bergambar": 25,
@@ -55,5 +55,5 @@
     "technology": 115,
     "business": 58
   },
-  "updated_at": "2026-12-16T16:40:56.736Z"
+  "updated_at": "2026-12-16T23:45:21.279Z"
 }
