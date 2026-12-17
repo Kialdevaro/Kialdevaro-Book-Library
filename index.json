@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 10056,
+  "total_books": 10175,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -16,6 +16,13 @@
     "books-11.json"
   ],
   "themes": {
+    "informasi-dokumentasi": 392,
+    "pendidikan-pembelajaran": 513,
+    "game-hiburan-interaktif": 89,
+    "bahasa-linguistik": 193,
+    "sastra-fiksi": 471,
+    "pertanian-pangan": 67,
+    "penelitian-publikasi": 74,
     "militer-pertahanan": 267,
     "kedokteran-kesehatan": 302,
     "teknik-rekayasa": 290,
@@ -36,25 +43,18 @@
     "ilmu-alam": 365,
     "arsitektur-pembangunan": 413,
     "seni-rupa-desain": 161,
-    "bahasa-linguistik": 192,
     "profesi-keterampilan": 287,
     "media-digital-audiovisual": 122,
-    "penelitian-publikasi": 74,
     "dokumen-arsip-resmi": 280,
     "media-berita-jurnalistik": 313,
-    "sastra-fiksi": 471,
     "jenis-buku-karya": 201,
-    "informasi-dokumentasi": 362,
     "transportasi-pariwisata": 184,
     "gaming": 116,
-    "pendidikan-pembelajaran": 425,
-    "pertanian-pangan": 67,
     "science": 114,
-    "game-hiburan-interaktif": 89,
     "komik-bergambar": 25,
     "olahraga-ilmu-gerak": 95,
     "technology": 115,
     "business": 58
   },
-  "updated_at": "2026-12-17T04:37:02.059Z"
+  "updated_at": "2026-12-17T12:21:15.903Z"
 }
