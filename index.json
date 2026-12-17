@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 9791,
+  "total_books": 10056,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -12,10 +12,18 @@
     "books-7.json",
     "books-8.json",
     "books-9.json",
-    "books-10.json"
+    "books-10.json",
+    "books-11.json"
   ],
   "themes": {
-    "sejarah-peradaban": 374,
+    "militer-pertahanan": 267,
+    "kedokteran-kesehatan": 302,
+    "teknik-rekayasa": 290,
+    "komputer-teknologi": 216,
+    "ilmu-formal": 462,
+    "filsafat-pemikiran": 319,
+    "agama-teologi": 354,
+    "sejarah-peradaban": 433,
     "bisnis-manajemen": 269,
     "hukum-keadilan": 358,
     "ekonomi-keuangan": 358,
@@ -26,8 +34,6 @@
     "budaya-peradaban": 477,
     "ilmu-sosial": 354,
     "ilmu-alam": 365,
-    "komputer-teknologi": 160,
-    "ilmu-formal": 462,
     "arsitektur-pembangunan": 413,
     "seni-rupa-desain": 161,
     "bahasa-linguistik": 192,
@@ -40,14 +46,9 @@
     "jenis-buku-karya": 201,
     "informasi-dokumentasi": 362,
     "transportasi-pariwisata": 184,
-    "militer-pertahanan": 267,
-    "agama-teologi": 354,
-    "filsafat-pemikiran": 265,
     "gaming": 116,
     "pendidikan-pembelajaran": 425,
     "pertanian-pangan": 67,
-    "kedokteran-kesehatan": 266,
-    "teknik-rekayasa": 230,
     "science": 114,
     "game-hiburan-interaktif": 89,
     "komik-bergambar": 25,
@@ -55,5 +56,5 @@
     "technology": 115,
     "business": 58
   },
-  "updated_at": "2026-12-16T23:45:21.279Z"
+  "updated_at": "2026-12-17T04:37:02.059Z"
 }
