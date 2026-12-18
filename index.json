@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 10383,
+  "total_books": 10499,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -16,16 +16,21 @@
     "books-11.json"
   ],
   "themes": {
-    "agama-teologi": 384,
-    "budaya-peradaban": 596,
-    "media-berita-jurnalistik": 313,
     "bahasa-linguistik": 193,
+    "transportasi-pariwisata": 184,
+    "seni-rupa-desain": 161,
+    "olahraga-ilmu-gerak": 95,
+    "militer-pertahanan": 296,
     "pertunjukan-media": 184,
     "informasi-dokumentasi": 422,
-    "seni-rupa-desain": 161,
+    "agama-teologi": 443,
+    "bisnis-manajemen": 297,
+    "profesi-keterampilan": 287,
+    "sejarah-peradaban": 433,
+    "budaya-peradaban": 596,
+    "media-berita-jurnalistik": 313,
     "gaming": 116,
     "pertanian-pangan": 67,
-    "militer-pertahanan": 267,
     "penelitian-publikasi": 74,
     "komik-bergambar": 25,
     "technology": 115,
@@ -37,8 +42,6 @@
     "komputer-teknologi": 216,
     "ilmu-formal": 462,
     "filsafat-pemikiran": 319,
-    "sejarah-peradaban": 433,
-    "bisnis-manajemen": 269,
     "hukum-keadilan": 358,
     "ekonomi-keuangan": 358,
     "ilmu-interdisipliner": 279,
@@ -47,14 +50,11 @@
     "ilmu-sosial": 354,
     "ilmu-alam": 365,
     "arsitektur-pembangunan": 413,
-    "profesi-keterampilan": 287,
     "media-digital-audiovisual": 122,
     "dokumen-arsip-resmi": 280,
     "jenis-buku-karya": 201,
-    "transportasi-pariwisata": 184,
     "science": 114,
-    "olahraga-ilmu-gerak": 95,
     "business": 58
   },
-  "updated_at": "2026-12-17T19:30:42.838Z"
+  "updated_at": "2026-12-18T00:11:20.218Z"
 }
