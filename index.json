@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 12015,
+  "total_books": 12274,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -18,6 +18,14 @@
     "books-13.json"
   ],
   "themes": {
+    "bisnis-manajemen": 324,
+    "profesi-keterampilan": 344,
+    "agama-teologi": 530,
+    "filsafat-pemikiran": 374,
+    "jenis-buku-karya": 231,
+    "sastra-fiksi": 589,
+    "budaya-peradaban": 711,
+    "pertunjukan-media": 214,
     "seni-rupa-desain": 161,
     "informasi-dokumentasi": 482,
     "penelitian-publikasi": 74,
@@ -29,14 +37,10 @@
     "ilmu-interdisipliner": 309,
     "transportasi-pariwisata": 214,
     "komputer-teknologi": 277,
-    "filsafat-pemikiran": 374,
     "sejarah-peradaban": 523,
     "dokumen-arsip-resmi": 337,
     "hukum-keadilan": 445,
-    "budaya-peradaban": 596,
     "ekonomi-keuangan": 432,
-    "pertunjukan-media": 184,
-    "bisnis-manajemen": 297,
     "media-berita-jurnalistik": 372,
     "politik-pemerintahan": 594,
     "ilmu-sosial": 441,
@@ -45,18 +49,14 @@
     "militer-pertahanan": 296,
     "arsip-objek-sumber-daya": 160,
     "science": 114,
-    "profesi-keterampilan": 344,
-    "jenis-buku-karya": 231,
     "gaming": 116,
     "game-hiburan-interaktif": 89,
     "media-digital-audiovisual": 151,
     "komik-bergambar": 25,
-    "sastra-fiksi": 589,
     "arsitektur-pembangunan": 502,
     "olahraga-ilmu-gerak": 95,
-    "agama-teologi": 443,
     "technology": 115,
     "business": 58
   },
-  "updated_at": "2026-12-19T20:52:45.434Z"
+  "updated_at": "2026-12-19T23:43:41.244Z"
 }
