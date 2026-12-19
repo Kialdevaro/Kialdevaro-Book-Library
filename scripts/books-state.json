@@ -1,5 +1,5 @@
 {
-  "queryCursor": 30,
+  "queryCursor": 46,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -36,10 +36,10 @@
     "gaming::esports": 40,
     "business::business": 40,
     "business::finance": 40,
-    "kedokteran-kesehatan::public health epidemiology nutrition": 40,
-    "kedokteran-kesehatan::psychiatry nursing dentistry": 40,
-    "pertanian-pangan::agronomy horticulture forestry": 40,
-    "pertanian-pangan::animal husbandry aquaculture": 40,
+    "kedokteran-kesehatan::public health epidemiology nutrition": 80,
+    "kedokteran-kesehatan::psychiatry nursing dentistry": 0,
+    "pertanian-pangan::agronomy horticulture forestry": 0,
+    "pertanian-pangan::animal husbandry aquaculture": 0,
     "pertanian-pangan::food technology nutrition food security": 80,
     "pertanian-pangan::organic farming hydroponics": 40,
     "bahasa-linguistik::linguistics phonetics syntax semantics": 40,
@@ -164,18 +164,18 @@
     "sejarah-peradaban::history of civilization": 200,
     "filsafat-pemikiran::philosophy metaphysics epistemology": 200,
     "filsafat-pemikiran::ethics logic aesthetics": 40,
-    "filsafat-pemikiran::philosophy of science mind": 160,
-    "filsafat-pemikiran::eastern stoic philosophy": 0,
-    "komputer-teknologi::computer science programming algorithms": 160,
-    "komputer-teknologi::artificial intelligence machine learning": 160,
-    "komputer-teknologi::cybersecurity cryptography cloud": 0,
+    "filsafat-pemikiran::philosophy of science mind": 200,
+    "filsafat-pemikiran::eastern stoic philosophy": 40,
+    "komputer-teknologi::computer science programming algorithms": 200,
+    "komputer-teknologi::artificial intelligence machine learning": 200,
+    "komputer-teknologi::cybersecurity cryptography cloud": 40,
     "komputer-teknologi::data science blockchain game dev": 0,
-    "teknik-rekayasa::civil mechanical electrical engineering": 160,
-    "teknik-rekayasa::aerospace automotive robotics": 0,
-    "teknik-rekayasa::chemical materials industrial engineering": 160,
-    "teknik-rekayasa::telecommunications biomedical engineering": 40,
-    "kedokteran-kesehatan::human anatomy physiology pathology": 160,
-    "kedokteran-kesehatan::pharmacology medicine surgery": 160
+    "teknik-rekayasa::civil mechanical electrical engineering": 200,
+    "teknik-rekayasa::aerospace automotive robotics": 40,
+    "teknik-rekayasa::chemical materials industrial engineering": 200,
+    "teknik-rekayasa::telecommunications biomedical engineering": 80,
+    "kedokteran-kesehatan::human anatomy physiology pathology": 200,
+    "kedokteran-kesehatan::pharmacology medicine surgery": 0
   },
-  "last_run": "2026-12-19T11:28:32.898Z"
+  "last_run": "2026-12-19T16:29:48.390Z"
 }

@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 11692,
+  "total_books": 11867,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -17,10 +17,15 @@
     "books-12.json"
   ],
   "themes": {
-    "penelitian-publikasi": 74,
-    "filsafat-pemikiran": 345,
-    "sejarah-peradaban": 523,
+    "kedokteran-kesehatan": 332,
+    "teknik-rekayasa": 345,
+    "ilmu-interdisipliner": 309,
     "bahasa-linguistik": 193,
+    "transportasi-pariwisata": 214,
+    "komputer-teknologi": 277,
+    "filsafat-pemikiran": 374,
+    "penelitian-publikasi": 74,
+    "sejarah-peradaban": 523,
     "informasi-dokumentasi": 422,
     "dokumen-arsip-resmi": 337,
     "hukum-keadilan": 445,
@@ -29,19 +34,15 @@
     "pertunjukan-media": 184,
     "seni-rupa-desain": 161,
     "bisnis-manajemen": 297,
-    "transportasi-pariwisata": 214,
     "media-berita-jurnalistik": 372,
-    "teknik-rekayasa": 290,
     "politik-pemerintahan": 594,
     "ilmu-sosial": 441,
     "ilmu-alam": 455,
     "ilmu-formal": 582,
     "militer-pertahanan": 296,
     "arsip-objek-sumber-daya": 160,
-    "kedokteran-kesehatan": 302,
     "science": 114,
     "profesi-keterampilan": 344,
-    "ilmu-interdisipliner": 309,
     "jenis-buku-karya": 231,
     "gaming": 116,
     "pertanian-pangan": 67,
@@ -54,8 +55,7 @@
     "agama-teologi": 443,
     "technology": 115,
     "pendidikan-pembelajaran": 513,
-    "komputer-teknologi": 216,
     "business": 58
   },
-  "updated_at": "2026-12-19T11:28:56.823Z"
+  "updated_at": "2026-12-19T16:30:33.431Z"
 }
