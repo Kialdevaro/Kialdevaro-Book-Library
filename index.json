@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 10998,
+  "total_books": 11355,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -13,13 +13,20 @@
     "books-8.json",
     "books-9.json",
     "books-10.json",
-    "books-11.json"
+    "books-11.json",
+    "books-12.json"
   ],
   "themes": {
-    "bahasa-linguistik": 193,
-    "pertunjukan-media": 184,
+    "politik-pemerintahan": 534,
+    "media-berita-jurnalistik": 372,
+    "ilmu-sosial": 441,
+    "budaya-peradaban": 596,
+    "ilmu-alam": 455,
+    "ilmu-formal": 582,
     "militer-pertahanan": 296,
     "arsip-objek-sumber-daya": 160,
+    "bahasa-linguistik": 193,
+    "pertunjukan-media": 184,
     "kedokteran-kesehatan": 302,
     "science": 114,
     "profesi-keterampilan": 344,
@@ -34,10 +41,8 @@
     "media-digital-audiovisual": 151,
     "penelitian-publikasi": 74,
     "informasi-dokumentasi": 422,
-    "media-berita-jurnalistik": 372,
     "ekonomi-keuangan": 358,
     "komik-bergambar": 25,
-    "budaya-peradaban": 596,
     "sastra-fiksi": 589,
     "transportasi-pariwisata": 214,
     "arsitektur-pembangunan": 502,
@@ -48,13 +53,9 @@
     "pendidikan-pembelajaran": 513,
     "teknik-rekayasa": 290,
     "komputer-teknologi": 216,
-    "ilmu-formal": 462,
     "filsafat-pemikiran": 319,
     "hukum-keadilan": 358,
-    "politik-pemerintahan": 474,
-    "ilmu-sosial": 354,
-    "ilmu-alam": 365,
     "business": 58
   },
-  "updated_at": "2026-12-18T21:34:45.924Z"
+  "updated_at": "2026-12-19T03:49:28.397Z"
 }
