@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ol__works_OL3233592W",
+    "google_id": "",
+    "title": "C programming",
+    "subtitle": "",
+    "authors": [
+      "K. N. King"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1996",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/252635-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3233592W",
+    "preview_link": "https://openlibrary.org/works/OL3233592W",
+    "added_at": "2026-12-03T23:47:33.857Z",
+    "updated_at": "2026-12-03T23:47:33.857Z"
+  },
+  {
+    "id": "ol__works_OL8221396W",
+    "google_id": "",
+    "title": "C++ Programming",
+    "subtitle": "",
+    "authors": [
+      "D. S. Malik"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2004",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/762861-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8221396W",
+    "preview_link": "https://openlibrary.org/works/OL8221396W",
+    "added_at": "2026-12-03T23:47:32.857Z",
+    "updated_at": "2026-12-03T23:47:32.857Z"
+  },
+  {
+    "id": "ol__works_OL2784125W",
+    "google_id": "",
+    "title": "Learning Python",
+    "subtitle": "",
+    "authors": [
+      "Mark Lutz",
+      "David Ascher"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1999",
+    "page_count": 0,
+    "language": "ger",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/1312568-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2784125W",
+    "preview_link": "https://openlibrary.org/works/OL2784125W",
+    "added_at": "2026-12-03T23:47:31.857Z",
+    "updated_at": "2026-12-03T23:47:31.857Z"
+  },
+  {
+    "id": "ol__works_OL7943176W",
+    "google_id": "",
+    "title": "C++",
+    "subtitle": "How to Program",
+    "authors": [
+      "Paul J. Deitel",
+      "Harvey M. Deitel"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1996",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/15111450-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL7943176W",
+    "preview_link": "https://openlibrary.org/works/OL7943176W",
+    "added_at": "2026-12-03T23:47:30.857Z",
+    "updated_at": "2026-12-03T23:47:30.857Z"
+  },
+  {
+    "id": "ol__works_OL3267304W",
+    "google_id": "",
+    "title": "Structure and Interpretation of Computer Programs (SICP)",
+    "subtitle": "",
+    "authors": [
+      "Harold Abelson",
+      "Gerald Jay Sussman",
+      "Julie Sussman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1985",
+    "page_count": 0,
+    "language": "ger",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/149338-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL3267304W",
+    "preview_link": "https://openlibrary.org/works/OL3267304W",
+    "added_at": "2026-12-03T23:47:29.857Z",
+    "updated_at": "2026-12-03T23:47:29.857Z"
+  },
+  {
+    "id": "ol__works_OL27275831W",
+    "google_id": "",
+    "title": "Programming in ANSI C",
+    "subtitle": "",
+    "authors": [
+      "E. Balagurusamy"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1994",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12597885-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL27275831W",
+    "preview_link": "https://openlibrary.org/works/OL27275831W",
+    "added_at": "2026-12-03T23:47:28.857Z",
+    "updated_at": "2026-12-03T23:47:28.857Z"
+  },
+  {
+    "id": "ol__works_OL22705232W",
+    "google_id": "",
+    "title": "Programming with Java",
+    "subtitle": "",
+    "authors": [
+      "E. Balagurusamy"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2001",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10487733-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL22705232W",
+    "preview_link": "https://openlibrary.org/works/OL22705232W",
+    "added_at": "2026-12-03T23:47:27.857Z",
+    "updated_at": "2026-12-03T23:47:27.857Z"
+  },
+  {
+    "id": "ol__works_OL16557740W",
+    "google_id": "",
+    "title": "The Program",
+    "subtitle": "",
+    "authors": [
+      "Suzanne Young"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2013",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/7441541-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL16557740W",
+    "preview_link": "https://openlibrary.org/works/OL16557740W",
+    "added_at": "2026-12-03T23:47:26.857Z",
+    "updated_at": "2026-12-03T23:47:26.857Z"
+  },
+  {
+    "id": "ol__works_OL30906747W",
+    "google_id": "",
+    "title": "Core Python Programming",
+    "subtitle": "",
+    "authors": [
+      "R. Nageswara Rao"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "hin",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13192647-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL30906747W",
+    "preview_link": "https://openlibrary.org/works/OL30906747W",
+    "added_at": "2026-12-03T23:47:25.857Z",
+    "updated_at": "2026-12-03T23:47:25.857Z"
+  },
+  {
+    "id": "ol__works_OL2784126W",
+    "google_id": "",
+    "title": "Programming Python",
+    "subtitle": "",
+    "authors": [
+      "Mark Lutz"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1996",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/805644-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL2784126W",
+    "preview_link": "https://openlibrary.org/works/OL2784126W",
+    "added_at": "2026-12-03T23:47:24.857Z",
+    "updated_at": "2026-12-03T23:47:24.857Z"
+  },
+  {
+    "id": "ol__works_OL9305390W",
+    "google_id": "",
+    "title": "Object-oriented Programming with C++",
+    "subtitle": "",
+    "authors": [
+      "E. Balagurusamy"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1997",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10420384-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL9305390W",
+    "preview_link": "https://openlibrary.org/works/OL9305390W",
+    "added_at": "2026-12-03T23:47:23.857Z",
+    "updated_at": "2026-12-03T23:47:23.857Z"
+  },
+  {
+    "id": "ol__works_OL53184W",
+    "google_id": "",
+    "title": "The C++ programming language",
+    "subtitle": "",
+    "authors": [
+      "Bjarne Stroustrup"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1986",
+    "page_count": 0,
+    "language": "pol",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/136583-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL53184W",
+    "preview_link": "https://openlibrary.org/works/OL53184W",
+    "added_at": "2026-12-03T23:47:22.857Z",
+    "updated_at": "2026-12-03T23:47:22.857Z"
+  },
+  {
+    "id": "ol__works_OL257263W",
+    "google_id": "",
+    "title": "The art of computer programming",
+    "subtitle": "",
+    "authors": [
+      "Donald Knuth"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1922",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/136600-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL257263W",
+    "preview_link": "https://openlibrary.org/works/OL257263W",
+    "added_at": "2026-12-03T23:47:21.857Z",
+    "updated_at": "2026-12-03T23:47:21.857Z"
+  },
+  {
+    "id": "ol__works_OL28215322W",
+    "google_id": "",
+    "title": "Aplikasi Analisis Multivariate Dengan Program IBM SPSS 25 (9th ed)",
+    "subtitle": "",
+    "authors": [
+      "Imam ghozali, 2018"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2018",
+    "page_count": 0,
+    "language": "ind",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/14911282-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL28215322W",
+    "preview_link": "https://openlibrary.org/works/OL28215322W",
+    "added_at": "2026-12-03T23:47:20.857Z",
+    "updated_at": "2026-12-03T23:47:20.857Z"
+  },
+  {
+    "id": "ol__works_OL4617640W",
+    "google_id": "",
+    "title": "The C Programming Language",
+    "subtitle": "",
+    "authors": [
+      "Brian W. Kernighan",
+      "Dennis MacAlistair Ritchie"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1978",
+    "page_count": 0,
+    "language": "pol",
+    "theme": "technology",
+    "theme_label": "Teknologi",
+    "categories": [
+      "Teknologi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6684943-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL4617640W",
+    "preview_link": "https://openlibrary.org/works/OL4617640W",
+    "added_at": "2026-12-03T23:47:19.857Z",
+    "updated_at": "2026-12-03T23:47:19.857Z"
+  }
+]

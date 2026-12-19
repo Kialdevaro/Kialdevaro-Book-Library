@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 11867,
+  "total_books": 12015,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -14,25 +14,28 @@
     "books-9.json",
     "books-10.json",
     "books-11.json",
-    "books-12.json"
+    "books-12.json",
+    "books-13.json"
   ],
   "themes": {
+    "seni-rupa-desain": 161,
+    "informasi-dokumentasi": 482,
+    "penelitian-publikasi": 74,
+    "pendidikan-pembelajaran": 601,
+    "pertanian-pangan": 67,
+    "bahasa-linguistik": 193,
     "kedokteran-kesehatan": 332,
     "teknik-rekayasa": 345,
     "ilmu-interdisipliner": 309,
-    "bahasa-linguistik": 193,
     "transportasi-pariwisata": 214,
     "komputer-teknologi": 277,
     "filsafat-pemikiran": 374,
-    "penelitian-publikasi": 74,
     "sejarah-peradaban": 523,
-    "informasi-dokumentasi": 422,
     "dokumen-arsip-resmi": 337,
     "hukum-keadilan": 445,
     "budaya-peradaban": 596,
     "ekonomi-keuangan": 432,
     "pertunjukan-media": 184,
-    "seni-rupa-desain": 161,
     "bisnis-manajemen": 297,
     "media-berita-jurnalistik": 372,
     "politik-pemerintahan": 594,
@@ -45,7 +48,6 @@
     "profesi-keterampilan": 344,
     "jenis-buku-karya": 231,
     "gaming": 116,
-    "pertanian-pangan": 67,
     "game-hiburan-interaktif": 89,
     "media-digital-audiovisual": 151,
     "komik-bergambar": 25,
@@ -54,8 +56,7 @@
     "olahraga-ilmu-gerak": 95,
     "agama-teologi": 443,
     "technology": 115,
-    "pendidikan-pembelajaran": 513,
     "business": 58
   },
-  "updated_at": "2026-12-19T16:30:33.431Z"
+  "updated_at": "2026-12-19T20:52:45.434Z"
 }
