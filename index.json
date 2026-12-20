@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 12711,
+  "total_books": 12829,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -18,14 +18,20 @@
     "books-13.json"
   ],
   "themes": {
+    "ilmu-formal": 642,
+    "arsip-objek-sumber-daya": 160,
+    "profesi-keterampilan": 402,
+    "agama-teologi": 530,
+    "informasi-dokumentasi": 482,
+    "seni-rupa-desain": 161,
+    "bahasa-linguistik": 193,
+    "game-hiburan-interaktif": 89,
     "media-digital-audiovisual": 180,
     "dokumen-arsip-resmi": 395,
     "sejarah-peradaban": 523,
     "media-berita-jurnalistik": 432,
     "sastra-fiksi": 688,
     "pertunjukan-media": 214,
-    "seni-rupa-desain": 161,
-    "informasi-dokumentasi": 482,
     "ilmu-alam": 455,
     "jenis-buku-karya": 261,
     "ilmu-interdisipliner": 337,
@@ -37,26 +43,20 @@
     "militer-pertahanan": 325,
     "bisnis-manajemen": 324,
     "kedokteran-kesehatan": 332,
-    "profesi-keterampilan": 344,
-    "agama-teologi": 530,
     "filsafat-pemikiran": 374,
     "budaya-peradaban": 711,
     "pertanian-pangan": 67,
-    "bahasa-linguistik": 193,
     "teknik-rekayasa": 345,
     "komputer-teknologi": 277,
     "hukum-keadilan": 445,
     "ekonomi-keuangan": 432,
     "politik-pemerintahan": 594,
     "ilmu-sosial": 441,
-    "ilmu-formal": 582,
-    "arsip-objek-sumber-daya": 160,
     "science": 114,
     "gaming": 116,
-    "game-hiburan-interaktif": 89,
     "komik-bergambar": 25,
     "technology": 115,
     "business": 58
   },
-  "updated_at": "2026-12-20T16:49:19.390Z"
+  "updated_at": "2026-12-20T21:04:49.475Z"
 }
