@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 12564,
+  "total_books": 12711,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -18,13 +18,16 @@
     "books-13.json"
   ],
   "themes": {
+    "media-digital-audiovisual": 180,
+    "dokumen-arsip-resmi": 395,
+    "sejarah-peradaban": 523,
+    "media-berita-jurnalistik": 432,
     "sastra-fiksi": 688,
     "pertunjukan-media": 214,
     "seni-rupa-desain": 161,
     "informasi-dokumentasi": 482,
     "ilmu-alam": 455,
     "jenis-buku-karya": 261,
-    "media-berita-jurnalistik": 372,
     "ilmu-interdisipliner": 337,
     "penelitian-publikasi": 74,
     "arsitektur-pembangunan": 590,
@@ -32,7 +35,6 @@
     "transportasi-pariwisata": 230,
     "olahraga-ilmu-gerak": 95,
     "militer-pertahanan": 325,
-    "sejarah-peradaban": 523,
     "bisnis-manajemen": 324,
     "kedokteran-kesehatan": 332,
     "profesi-keterampilan": 344,
@@ -43,7 +45,6 @@
     "bahasa-linguistik": 193,
     "teknik-rekayasa": 345,
     "komputer-teknologi": 277,
-    "dokumen-arsip-resmi": 337,
     "hukum-keadilan": 445,
     "ekonomi-keuangan": 432,
     "politik-pemerintahan": 594,
@@ -53,10 +54,9 @@
     "science": 114,
     "gaming": 116,
     "game-hiburan-interaktif": 89,
-    "media-digital-audiovisual": 151,
     "komik-bergambar": 25,
     "technology": 115,
     "business": 58
   },
-  "updated_at": "2026-12-20T11:37:26.962Z"
+  "updated_at": "2026-12-20T16:49:19.390Z"
 }
