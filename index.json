@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 14917,
+  "total_books": 15152,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -17,21 +17,26 @@
     "books-12.json",
     "books-13.json",
     "books-14.json",
-    "books-15.json"
+    "books-15.json",
+    "books-16.json"
   ],
   "themes": {
-    "ilmu-sosial": 620,
-    "dokumen-arsip-resmi": 444,
-    "hukum-keadilan": 585,
     "bahasa-linguistik": 194,
+    "teknik-rekayasa": 403,
+    "komputer-teknologi": 390,
+    "ilmu-formal": 816,
+    "filsafat-pemikiran": 491,
+    "sejarah-peradaban": 700,
+    "dokumen-arsip-resmi": 444,
+    "informasi-dokumentasi": 542,
+    "hukum-keadilan": 614,
+    "budaya-peradaban": 799,
+    "ilmu-sosial": 620,
     "ekonomi-keuangan": 552,
     "pertunjukan-media": 244,
     "politik-pemerintahan": 834,
-    "budaya-peradaban": 799,
     "ilmu-alam": 633,
     "ilmu-interdisipliner": 337,
-    "komputer-teknologi": 332,
-    "ilmu-formal": 816,
     "arsitektur-pembangunan": 679,
     "seni-rupa-desain": 161,
     "arsip-objek-sumber-daya": 160,
@@ -48,17 +53,13 @@
     "bisnis-manajemen": 352,
     "media-digital-audiovisual": 190,
     "media-berita-jurnalistik": 492,
-    "informasi-dokumentasi": 542,
     "komik-bergambar": 25,
     "sastra-fiksi": 748,
     "transportasi-pariwisata": 230,
     "olahraga-ilmu-gerak": 95,
-    "sejarah-peradaban": 611,
     "agama-teologi": 618,
-    "filsafat-pemikiran": 432,
     "technology": 115,
-    "teknik-rekayasa": 403,
     "business": 58
   },
-  "updated_at": "2026-12-24T01:09:42.313Z"
+  "updated_at": "2026-12-24T09:50:10.092Z"
 }
