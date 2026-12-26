@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 15830,
+  "total_books": 15861,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -21,29 +21,30 @@
     "books-16.json"
   ],
   "themes": {
-    "bahasa-linguistik": 194,
+    "profesi-keterampilan": 488,
+    "politik-pemerintahan": 834,
+    "informasi-dokumentasi": 600,
+    "media-berita-jurnalistik": 547,
+    "penelitian-publikasi": 75,
     "militer-pertahanan": 383,
+    "jenis-buku-karya": 321,
+    "bahasa-linguistik": 194,
+    "seni-rupa-desain": 161,
+    "dokumen-arsip-resmi": 459,
+    "ekonomi-keuangan": 552,
     "ilmu-interdisipliner": 337,
     "pertunjukan-media": 274,
     "pendidikan-pembelajaran": 768,
     "sejarah-peradaban": 700,
-    "dokumen-arsip-resmi": 455,
-    "media-berita-jurnalistik": 547,
-    "informasi-dokumentasi": 600,
-    "penelitian-publikasi": 75,
-    "seni-rupa-desain": 161,
     "sastra-fiksi": 807,
-    "jenis-buku-karya": 321,
     "science": 114,
     "arsitektur-pembangunan": 769,
     "transportasi-pariwisata": 230,
     "bisnis-manajemen": 380,
-    "profesi-keterampilan": 461,
     "agama-teologi": 707,
     "game-hiburan-interaktif": 90,
     "budaya-peradaban": 887,
     "komik-bergambar": 25,
-    "politik-pemerintahan": 834,
     "komputer-teknologi": 390,
     "teknik-rekayasa": 433,
     "pertanian-pangan": 67,
@@ -52,7 +53,6 @@
     "filsafat-pemikiran": 491,
     "hukum-keadilan": 614,
     "ilmu-sosial": 620,
-    "ekonomi-keuangan": 552,
     "ilmu-alam": 633,
     "arsip-objek-sumber-daya": 160,
     "gaming": 116,
@@ -61,5 +61,5 @@
     "technology": 115,
     "business": 58
   },
-  "updated_at": "2026-12-26T00:53:46.915Z"
+  "updated_at": "2026-12-26T09:25:19.169Z"
 }

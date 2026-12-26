@@ -1,5 +1,5 @@
 {
-  "queryCursor": 118,
+  "queryCursor": 134,
   "offsets": {
     "technology::programming software engineering": 0,
     "technology::artificial intelligence machine learning": 0,
@@ -112,22 +112,22 @@
     "media-berita-jurnalistik::press reporting opinion": 320,
     "dokumen-arsip-resmi::constitution treaties international law": 320,
     "dokumen-arsip-resmi::patents technical manual standards": 0,
-    "dokumen-arsip-resmi::financial report corporate governance": 280,
-    "dokumen-arsip-resmi::public policy legal documents": 40,
-    "penelitian-publikasi::scientific journal research methodology": 40,
+    "dokumen-arsip-resmi::financial report corporate governance": 320,
+    "dokumen-arsip-resmi::public policy legal documents": 80,
+    "penelitian-publikasi::scientific journal research methodology": 0,
     "penelitian-publikasi::thesis dissertation conference proceedings": 0,
-    "penelitian-publikasi::literature review meta analysis": 40,
-    "penelitian-publikasi::research dataset academic": 40,
+    "penelitian-publikasi::literature review meta analysis": 80,
+    "penelitian-publikasi::research dataset academic": 0,
     "media-digital-audiovisual::documentary film podcast audiobook": 0,
-    "media-digital-audiovisual::virtual reality augmented reality": 280,
+    "media-digital-audiovisual::virtual reality augmented reality": 0,
     "media-digital-audiovisual::educational video tutorial webinar": 0,
-    "media-digital-audiovisual::interactive simulation digital museum": 40,
-    "game-hiburan-interaktif::video game history game design": 120,
-    "game-hiburan-interaktif::game engine developer studio": 40,
+    "media-digital-audiovisual::interactive simulation digital museum": 0,
+    "game-hiburan-interaktif::video game history game design": 0,
+    "game-hiburan-interaktif::game engine developer studio": 0,
     "game-hiburan-interaktif::esports gaming culture lore": 0,
-    "game-hiburan-interaktif::game soundtrack art interactive": 40,
-    "profesi-keterampilan::career skills vocational training": 120,
-    "profesi-keterampilan::professional ethics leadership": 280,
+    "game-hiburan-interaktif::game soundtrack art interactive": 0,
+    "profesi-keterampilan::career skills vocational training": 0,
+    "profesi-keterampilan::professional ethics leadership": 320,
     "profesi-keterampilan::technical skills trades craft": 40,
     "profesi-keterampilan::workplace skills management": 240,
     "arsip-objek-sumber-daya::animals plants fungi microorganisms": 40,
@@ -177,5 +177,5 @@
     "kedokteran-kesehatan::human anatomy physiology pathology": 0,
     "kedokteran-kesehatan::pharmacology medicine surgery": 80
   },
-  "last_run": "2026-12-26T00:53:25.760Z"
+  "last_run": "2026-12-26T09:24:57.485Z"
 }
