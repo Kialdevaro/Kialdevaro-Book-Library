@@ -1,6 +1,6 @@
 {
   "title": "Master Ensiklopedia Pengetahuan Dunia",
-  "total_books": 16155,
+  "total_books": 16482,
   "shard_size": 1000,
   "shards": [
     "books-1.json",
@@ -22,17 +22,20 @@
     "books-17.json"
   ],
   "themes": {
-    "ilmu-sosial": 678,
+    "sejarah-peradaban": 730,
+    "hukum-keadilan": 702,
+    "militer-pertahanan": 383,
+    "ekonomi-keuangan": 612,
+    "politik-pemerintahan": 954,
     "budaya-peradaban": 887,
+    "ilmu-sosial": 707,
     "kedokteran-kesehatan": 361,
     "ilmu-alam": 722,
     "ilmu-formal": 935,
     "teknik-rekayasa": 433,
-    "militer-pertahanan": 383,
     "arsip-objek-sumber-daya": 160,
     "pendidikan-pembelajaran": 768,
     "profesi-keterampilan": 516,
-    "politik-pemerintahan": 834,
     "informasi-dokumentasi": 600,
     "media-berita-jurnalistik": 547,
     "penelitian-publikasi": 75,
@@ -40,10 +43,8 @@
     "bahasa-linguistik": 194,
     "seni-rupa-desain": 161,
     "dokumen-arsip-resmi": 459,
-    "ekonomi-keuangan": 552,
     "ilmu-interdisipliner": 337,
     "pertunjukan-media": 274,
-    "sejarah-peradaban": 700,
     "sastra-fiksi": 807,
     "science": 114,
     "arsitektur-pembangunan": 769,
@@ -55,12 +56,11 @@
     "komputer-teknologi": 390,
     "pertanian-pangan": 67,
     "filsafat-pemikiran": 491,
-    "hukum-keadilan": 614,
     "gaming": 116,
     "media-digital-audiovisual": 190,
     "olahraga-ilmu-gerak": 95,
     "technology": 115,
     "business": 58
   },
-  "updated_at": "2026-12-26T17:18:33.055Z"
+  "updated_at": "2026-12-26T21:23:32.892Z"
 }
