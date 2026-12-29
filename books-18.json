@@ -1,5 +1,1068 @@
 [
   {
+    "id": "ol__works_OL20825576W",
+    "google_id": "",
+    "title": "eSports is Business",
+    "subtitle": "",
+    "authors": [
+      "Tobias M. Scholz"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10129385-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20825576W",
+    "preview_link": "https://openlibrary.org/works/OL20825576W",
+    "added_at": "2026-12-03T23:52:39.858Z",
+    "updated_at": "2026-12-03T23:52:39.858Z"
+  },
+  {
+    "id": "ol__works_OL21656499W",
+    "google_id": "",
+    "title": "E-Sports Revolution",
+    "subtitle": "",
+    "authors": [
+      "Daniel Mauleon"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21656499W",
+    "preview_link": "https://openlibrary.org/works/OL21656499W",
+    "added_at": "2026-12-03T23:52:38.858Z",
+    "updated_at": "2026-12-03T23:52:38.858Z"
+  },
+  {
+    "id": "ol__works_OL25227263W",
+    "google_id": "",
+    "title": "Understanding Esports",
+    "subtitle": "",
+    "authors": [
+      "Ryan Rogers",
+      "Kelly L. Adams",
+      "Andrew C. Billings",
+      "Nick Bowman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13161647-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL25227263W",
+    "preview_link": "https://openlibrary.org/works/OL25227263W",
+    "added_at": "2026-12-03T23:52:37.858Z",
+    "updated_at": "2026-12-03T23:52:37.858Z"
+  },
+  {
+    "id": "ol__works_OL21893280W",
+    "google_id": "",
+    "title": "Esports",
+    "subtitle": "",
+    "authors": [
+      "Josh Gregory"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2020",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21893280W",
+    "preview_link": "https://openlibrary.org/works/OL21893280W",
+    "added_at": "2026-12-03T23:52:36.858Z",
+    "updated_at": "2026-12-03T23:52:36.858Z"
+  },
+  {
+    "id": "ol__works_OL26570805W",
+    "google_id": "",
+    "title": "Esports",
+    "subtitle": "",
+    "authors": [
+      "Josh Gregory"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2020",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL26570805W",
+    "preview_link": "https://openlibrary.org/works/OL26570805W",
+    "added_at": "2026-12-03T23:52:35.858Z",
+    "updated_at": "2026-12-03T23:52:35.858Z"
+  },
+  {
+    "id": "ol__works_OL21698538W",
+    "google_id": "",
+    "title": "Esports Business Management",
+    "subtitle": "",
+    "authors": [
+      "David Hedlund",
+      "Gil Fried",
+      "Rick Smith"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2020",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21698538W",
+    "preview_link": "https://openlibrary.org/works/OL21698538W",
+    "added_at": "2026-12-03T23:52:34.858Z",
+    "updated_at": "2026-12-03T23:52:34.858Z"
+  },
+  {
+    "id": "ol__works_OL25032997W",
+    "google_id": "",
+    "title": "Procedural Generation in Game Design",
+    "subtitle": "",
+    "authors": [
+      "Tanya Short",
+      "Tarn Adams"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2017",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11947111-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL25032997W",
+    "preview_link": "https://openlibrary.org/works/OL25032997W",
+    "added_at": "2026-12-03T23:52:33.858Z",
+    "updated_at": "2026-12-03T23:52:33.858Z"
+  },
+  {
+    "id": "ol__works_OL8957692W",
+    "google_id": "",
+    "title": "Game design complete",
+    "subtitle": "",
+    "authors": [
+      "Patrick O'Luanaigh"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2005",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/961031-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8957692W",
+    "preview_link": "https://openlibrary.org/works/OL8957692W",
+    "added_at": "2026-12-03T23:52:32.858Z",
+    "updated_at": "2026-12-03T23:52:32.858Z"
+  },
+  {
+    "id": "ol__works_OL16672102W",
+    "google_id": "",
+    "title": "Game design theory",
+    "subtitle": "",
+    "authors": [
+      "Keith Burgun"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2012",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8652738-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL16672102W",
+    "preview_link": "https://openlibrary.org/works/OL16672102W",
+    "added_at": "2026-12-03T23:52:31.858Z",
+    "updated_at": "2026-12-03T23:52:31.858Z"
+  },
+  {
+    "id": "ol__works_OL8947782W",
+    "google_id": "",
+    "title": "Patterns in game design",
+    "subtitle": "",
+    "authors": [
+      "Staffan Bjork",
+      "Jussi Holopainen"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2004",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/848329-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8947782W",
+    "preview_link": "https://openlibrary.org/works/OL8947782W",
+    "added_at": "2026-12-03T23:52:30.858Z",
+    "updated_at": "2026-12-03T23:52:30.858Z"
+  },
+  {
+    "id": "ol__works_OL16923144W",
+    "google_id": "",
+    "title": "Rules of play",
+    "subtitle": "",
+    "authors": [
+      "Katie Salen",
+      "Eric Zimmerman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2003",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/150926-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL16923144W",
+    "preview_link": "https://openlibrary.org/works/OL16923144W",
+    "added_at": "2026-12-03T23:52:29.858Z",
+    "updated_at": "2026-12-03T23:52:29.858Z"
+  },
+  {
+    "id": "ol__works_OL26199923W",
+    "google_id": "",
+    "title": "Game design",
+    "subtitle": "",
+    "authors": [
+      "Marc Saltzman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1999",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12193179-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL26199923W",
+    "preview_link": "https://openlibrary.org/works/OL26199923W",
+    "added_at": "2026-12-03T23:52:28.858Z",
+    "updated_at": "2026-12-03T23:52:28.858Z"
+  },
+  {
+    "id": "ol__works_OL20030968W",
+    "google_id": "",
+    "title": "Games, design and play",
+    "subtitle": "",
+    "authors": [
+      "Colleen Macklin",
+      "John Sharp"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2016",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13524989-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20030968W",
+    "preview_link": "https://openlibrary.org/works/OL20030968W",
+    "added_at": "2026-12-03T23:52:27.858Z",
+    "updated_at": "2026-12-03T23:52:27.858Z"
+  },
+  {
+    "id": "ol__works_OL15024223W",
+    "google_id": "",
+    "title": "Challenges for game designers",
+    "subtitle": "",
+    "authors": [
+      "Brenda Brathwaite"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2009",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13053064-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15024223W",
+    "preview_link": "https://openlibrary.org/works/OL15024223W",
+    "added_at": "2026-12-03T23:52:26.858Z",
+    "updated_at": "2026-12-03T23:52:26.858Z"
+  },
+  {
+    "id": "ol__works_OL5800761W",
+    "google_id": "",
+    "title": "Game Design Workshop",
+    "subtitle": "",
+    "authors": [
+      "Tracy Fullerton"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2008",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/2339598-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5800761W",
+    "preview_link": "https://openlibrary.org/works/OL5800761W",
+    "added_at": "2026-12-03T23:52:25.858Z",
+    "updated_at": "2026-12-03T23:52:25.858Z"
+  },
+  {
+    "id": "ol__works_OL20851431W",
+    "google_id": "",
+    "title": "Building Blocks of Tabletop Game Design",
+    "subtitle": "",
+    "authors": [
+      "Geoffrey Engelstein",
+      "Isaac Shalev"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10163283-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20851431W",
+    "preview_link": "https://openlibrary.org/works/OL20851431W",
+    "added_at": "2026-12-03T23:52:24.858Z",
+    "updated_at": "2026-12-03T23:52:24.858Z"
+  },
+  {
+    "id": "ol__works_OL8849800W",
+    "google_id": "",
+    "title": "Game design",
+    "subtitle": "",
+    "authors": [
+      "Richard Rouse",
+      "Rouse, Richard III"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2001",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/776990-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8849800W",
+    "preview_link": "https://openlibrary.org/works/OL8849800W",
+    "added_at": "2026-12-03T23:52:23.858Z",
+    "updated_at": "2026-12-03T23:52:23.858Z"
+  },
+  {
+    "id": "ol__works_OL20901026W",
+    "google_id": "",
+    "title": "Game Mechanics",
+    "subtitle": "",
+    "authors": [
+      "Ernest Adams",
+      "Joris Dormans"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2012",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/10239033-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20901026W",
+    "preview_link": "https://openlibrary.org/works/OL20901026W",
+    "added_at": "2026-12-03T23:52:22.858Z",
+    "updated_at": "2026-12-03T23:52:22.858Z"
+  },
+  {
+    "id": "ol__works_OL15087777W",
+    "google_id": "",
+    "title": "Fundamentals of game design",
+    "subtitle": "",
+    "authors": [
+      "Ernest Adams"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2010",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12512780-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15087777W",
+    "preview_link": "https://openlibrary.org/works/OL15087777W",
+    "added_at": "2026-12-03T23:52:21.858Z",
+    "updated_at": "2026-12-03T23:52:21.858Z"
+  },
+  {
+    "id": "ol__works_OL5742676W",
+    "google_id": "",
+    "title": "Game design",
+    "subtitle": "",
+    "authors": [
+      "Bob Bates"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2002",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/866489-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5742676W",
+    "preview_link": "https://openlibrary.org/works/OL5742676W",
+    "added_at": "2026-12-03T23:52:20.858Z",
+    "updated_at": "2026-12-03T23:52:20.858Z"
+  },
+  {
+    "id": "ol__works_OL5268288W",
+    "google_id": "",
+    "title": "Chris Crawford on game design",
+    "subtitle": "",
+    "authors": [
+      "Chris Crawford"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2003",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/87436-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5268288W",
+    "preview_link": "https://openlibrary.org/works/OL5268288W",
+    "added_at": "2026-12-03T23:52:19.858Z",
+    "updated_at": "2026-12-03T23:52:19.858Z"
+  },
+  {
+    "id": "ol__works_OL21622293W",
+    "google_id": "",
+    "title": "Game Design Workshop",
+    "subtitle": "",
+    "authors": [
+      "Tracy Fullerton"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2004",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL21622293W",
+    "preview_link": "https://openlibrary.org/works/OL21622293W",
+    "added_at": "2026-12-03T23:52:18.858Z",
+    "updated_at": "2026-12-03T23:52:18.858Z"
+  },
+  {
+    "id": "ol__works_OL12037852W",
+    "google_id": "",
+    "title": "Game feel",
+    "subtitle": "",
+    "authors": [
+      "Steve Swink"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2008",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8652742-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL12037852W",
+    "preview_link": "https://openlibrary.org/works/OL12037852W",
+    "added_at": "2026-12-03T23:52:17.858Z",
+    "updated_at": "2026-12-03T23:52:17.858Z"
+  },
+  {
+    "id": "ol__works_OL24534888W",
+    "google_id": "",
+    "title": "Game Design Deep Dive",
+    "subtitle": "",
+    "authors": [
+      "Joshua Bycer"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11171509-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL24534888W",
+    "preview_link": "https://openlibrary.org/works/OL24534888W",
+    "added_at": "2026-12-03T23:52:16.858Z",
+    "updated_at": "2026-12-03T23:52:16.858Z"
+  },
+  {
+    "id": "ol__works_OL20721071W",
+    "google_id": "",
+    "title": "A Game Design Vocabulary",
+    "subtitle": "",
+    "authors": [
+      "Anna Anthropy",
+      "Naomi Clark"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9403888-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL20721071W",
+    "preview_link": "https://openlibrary.org/works/OL20721071W",
+    "added_at": "2026-12-03T23:52:14.858Z",
+    "updated_at": "2026-12-03T23:52:14.858Z"
+  },
+  {
+    "id": "ol__works_OL15087776W",
+    "google_id": "",
+    "title": "Fundamentals of Game Design",
+    "subtitle": "",
+    "authors": [
+      "Ernest Adams"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2006",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/87961-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL15087776W",
+    "preview_link": "https://openlibrary.org/works/OL15087776W",
+    "added_at": "2026-12-03T23:52:13.858Z",
+    "updated_at": "2026-12-03T23:52:13.858Z"
+  },
+  {
+    "id": "ol__works_OL30288737W",
+    "google_id": "",
+    "title": "Terminplaner",
+    "subtitle": "",
+    "authors": [
+      "Game Develo Game Designer Geschenkideen"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2019",
+    "page_count": 0,
+    "language": "ger",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/13475035-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL30288737W",
+    "preview_link": "https://openlibrary.org/works/OL30288737W",
+    "added_at": "2026-12-03T23:52:12.858Z",
+    "updated_at": "2026-12-03T23:52:12.858Z"
+  },
+  {
+    "id": "ol__works_OL5800762W",
+    "google_id": "",
+    "title": "Game design workshop",
+    "subtitle": "",
+    "authors": [
+      "Tracy Fullerton"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2004",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/834366-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5800762W",
+    "preview_link": "https://openlibrary.org/works/OL5800762W",
+    "added_at": "2026-12-03T23:52:11.858Z",
+    "updated_at": "2026-12-03T23:52:11.858Z"
+  },
+  {
+    "id": "ol__works_OL19976723W",
+    "google_id": "",
+    "title": "Game design",
+    "subtitle": "",
+    "authors": [
+      "Greg Austic"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2013",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9565385-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL19976723W",
+    "preview_link": "https://openlibrary.org/works/OL19976723W",
+    "added_at": "2026-12-03T23:52:10.858Z",
+    "updated_at": "2026-12-03T23:52:10.858Z"
+  },
+  {
+    "id": "ol__works_OL8955085W",
+    "google_id": "",
+    "title": "Theory of Fun for Game Design",
+    "subtitle": "",
+    "authors": [
+      "Raph Koster"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2004",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/958619-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL8955085W",
+    "preview_link": "https://openlibrary.org/works/OL8955085W",
+    "added_at": "2026-12-03T23:52:09.858Z",
+    "updated_at": "2026-12-03T23:52:09.858Z"
+  },
+  {
+    "id": "ol__works_OL13618121W",
+    "google_id": "",
+    "title": "The Art of Game Design",
+    "subtitle": "",
+    "authors": [
+      "Jesse Schell"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2008",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9317386-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL13618121W",
+    "preview_link": "https://openlibrary.org/works/OL13618121W",
+    "added_at": "2026-12-03T23:52:08.858Z",
+    "updated_at": "2026-12-03T23:52:08.858Z"
+  },
+  {
+    "id": "ol__works_OL1051312W",
+    "google_id": "",
+    "title": "Sacred games",
+    "subtitle": "",
+    "authors": [
+      "Vikram Chandra"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2006",
+    "page_count": 0,
+    "language": "und",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/46045-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL1051312W",
+    "preview_link": "https://openlibrary.org/works/OL1051312W",
+    "added_at": "2026-12-03T23:52:07.858Z",
+    "updated_at": "2026-12-03T23:52:07.858Z"
+  },
+  {
+    "id": "ol__works_OL27916409W",
+    "google_id": "",
+    "title": "Game Changer",
+    "subtitle": "",
+    "authors": [
+      "Rachel Reid"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2018",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/11050489-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL27916409W",
+    "preview_link": "https://openlibrary.org/works/OL27916409W",
+    "added_at": "2026-12-03T23:52:06.858Z",
+    "updated_at": "2026-12-03T23:52:06.858Z"
+  },
+  {
+    "id": "ol__works_OL29899W",
+    "google_id": "",
+    "title": "The Egypt game",
+    "subtitle": "",
+    "authors": [
+      "Zilpha Keatley Snyder"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1967",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/282839-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL29899W",
+    "preview_link": "https://openlibrary.org/works/OL29899W",
+    "added_at": "2026-12-03T23:52:05.858Z",
+    "updated_at": "2026-12-03T23:52:05.858Z"
+  },
+  {
+    "id": "ol__works_OL449013W",
+    "google_id": "",
+    "title": "Patriot games",
+    "subtitle": "",
+    "authors": [
+      "Tom Clancy"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1975",
+    "page_count": 0,
+    "language": "chi",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/258363-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL449013W",
+    "preview_link": "https://openlibrary.org/works/OL449013W",
+    "added_at": "2026-12-03T23:52:04.858Z",
+    "updated_at": "2026-12-03T23:52:04.858Z"
+  },
+  {
+    "id": "ol__works_OL41245W",
+    "google_id": "",
+    "title": "Hour Game",
+    "subtitle": "",
+    "authors": [
+      "David Baldacci"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2004",
+    "page_count": 0,
+    "language": "fre",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/2271161-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL41245W",
+    "preview_link": "https://openlibrary.org/works/OL41245W",
+    "added_at": "2026-12-03T23:52:03.858Z",
+    "updated_at": "2026-12-03T23:52:03.858Z"
+  },
+  {
+    "id": "ol__works_OL56909W",
+    "google_id": "",
+    "title": "The Vor Game",
+    "subtitle": "",
+    "authors": [
+      "Lois McMaster Bujold"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1990",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/5807570-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL56909W",
+    "preview_link": "https://openlibrary.org/works/OL56909W",
+    "added_at": "2026-12-03T23:52:02.858Z",
+    "updated_at": "2026-12-03T23:52:02.858Z"
+  },
+  {
+    "id": "ol__works_OL72379W",
+    "google_id": "",
+    "title": "Fear Street - The Fire Game",
+    "subtitle": "",
+    "authors": [
+      "Robert Lawrence Stine"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1991",
+    "page_count": 0,
+    "language": "fre",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/409042-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL72379W",
+    "preview_link": "https://openlibrary.org/works/OL72379W",
+    "added_at": "2026-12-03T23:52:01.858Z",
+    "updated_at": "2026-12-03T23:52:01.858Z"
+  },
+  {
+    "id": "ol__works_OL679281W",
+    "google_id": "",
+    "title": "A Game of You",
+    "subtitle": "",
+    "authors": [
+      "Neil Gaiman"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1993",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/4829799-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL679281W",
+    "preview_link": "https://openlibrary.org/works/OL679281W",
+    "added_at": "2026-12-03T23:52:00.858Z",
+    "updated_at": "2026-12-03T23:52:00.858Z"
+  },
+  {
+    "id": "ol__works_OL273902W",
+    "google_id": "",
+    "title": "The Game",
+    "subtitle": "Penetrating the Secret Society of Pickup Artists",
+    "authors": [
+      "Neil Strauss"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2005",
+    "page_count": 0,
+    "language": "ger",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/8538692-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL273902W",
+    "preview_link": "https://openlibrary.org/works/OL273902W",
+    "added_at": "2026-12-03T23:51:59.858Z",
+    "updated_at": "2026-12-03T23:51:59.858Z"
+  },
+  {
+    "id": "ol__works_OL11327968W",
+    "google_id": "",
+    "title": "Rules Of The Game",
+    "subtitle": "",
+    "authors": [
+      "Penny Jordan"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "1984",
+    "page_count": 0,
+    "language": "eng",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/6615293-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL11327968W",
+    "preview_link": "https://openlibrary.org/works/OL11327968W",
+    "added_at": "2026-12-03T23:51:58.858Z",
+    "updated_at": "2026-12-03T23:51:58.858Z"
+  },
+  {
+    "id": "ol__works_OL5735360W",
+    "google_id": "",
+    "title": "Catching Fire",
+    "subtitle": "",
+    "authors": [
+      "Suzanne Collins"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2009",
+    "page_count": 0,
+    "language": "rus",
+    "theme": "gaming",
+    "theme_label": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/12646539-M.jpg",
+    "description": "",
+    "info_url": "https://openlibrary.org/works/OL5735360W",
+    "preview_link": "https://openlibrary.org/works/OL5735360W",
+    "added_at": "2026-12-03T23:51:56.858Z",
+    "updated_at": "2026-12-03T23:51:56.858Z"
+  },
+  {
     "id": "ol__works_OL11277328W",
     "google_id": "",
     "title": "Love Games",
