@@ -1,5 +1,33 @@
 [
   {
+    "id": "ol__works_OL20700398W",
+    "google_id": "",
+    "title": "Artificial Intelligence for Knowledge Management",
+    "subtitle": "",
+    "authors": [
+      "Eunika Mercier-Laurent",
+      "Danielle Boulanger"
+    ],
+    "publisher": "Penerbit Resmi",
+    "published_date": "2014",
+    "page_count": 0,
+    "language": "ger",
+    "sector_id": "15",
+    "theme": "informasi-dokumentasi",
+    "theme_label": "15. Ilmu Informasi & Dokumentasi",
+    "topic_query": "knowledge management publishing",
+    "categories": [
+      "15. Ilmu Informasi & Dokumentasi"
+    ],
+    "isbn": "",
+    "thumbnail": "https://covers.openlibrary.org/b/id/9377126-M.jpg",
+    "description": "Karya berjudul \"Artificial Intelligence for Knowledge Management\" disusun oleh Eunika Mercier-Laurent, Danielle Boulanger yang diterbitkan pada tahun 2014 dan dikelompokkan ke dalam rak 15. Ilmu Informasi & Dokumentasi (topik indeks: knowledge management publishing). Di dalam Master Ensiklopedia Pengetahuan Dunia, entri ini berfungsi sebagai referensi katalog untuk membantu pembaca menelusuri topik knowledge management publishing pada bidang 15. Ilmu Informasi & Dokumentasi, memeriksa detail penerbitan, serta mengakses halaman katalog atau pratinjau resminya. Klasifikasi subjeknya mencakup 15. Ilmu Informasi & Dokumentasi.",
+    "info_url": "https://openlibrary.org/works/OL20700398W",
+    "preview_link": "https://openlibrary.org/works/OL20700398W",
+    "added_at": "2026-12-04T00:00:47.861Z",
+    "updated_at": "2026-12-04T00:00:47.861Z"
+  },
+  {
     "id": "ol__works_OL16925649W",
     "google_id": "",
     "title": "Harvard business review on knowledge management",
